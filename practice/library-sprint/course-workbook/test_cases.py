@@ -47,6 +47,11 @@ class Cases(unittest.TestCase):
         with self.assertRaises(ValueError):
             percentage(4, 3)
 
+    def test_lesson38_empty_goal_is_not_achieved(self):
+        self.d['review']['goal_requires'] = []
+        with self.assertRaisesRegex(ValueError, 'review goal must name at least one required outcome item'):
+            evaluate(self.d)
+
     def test_done_not_accepted_or_goal(self):
         self.d['review']['goal_requires'].append('SR-22')
         result = evaluate(self.d)

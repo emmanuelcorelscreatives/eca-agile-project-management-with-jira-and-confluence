@@ -59,6 +59,8 @@ def evaluate(d):
     if sum(remaining) > p['revised_allowance'] or swapped > p['revised_allowance']:
         raise ValueError('revised allowance exceeded')
     r = d['review']
+    if not isinstance(r['goal_requires'], list) or not r['goal_requires']:
+        raise ValueError('review goal must name at least one required outcome item')
     ids = [i['id'] for i in r['items']]
     if len(set(ids)) != len(ids) or not set(r['goal_requires']) <= set(ids):
         raise ValueError('review inventory mismatch')
