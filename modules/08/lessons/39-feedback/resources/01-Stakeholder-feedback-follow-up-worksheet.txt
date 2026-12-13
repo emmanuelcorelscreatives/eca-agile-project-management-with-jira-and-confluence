@@ -1,0 +1,19 @@
+Agile Project Management with Jira and Confluence — Lesson 39: Feedback
+Resource: Stakeholder feedback follow-up worksheet
+Purpose: Practice preserving a response, separating the request from the likely need, and naming a concrete next action before recording a follow-up.
+
+For each response, fill in: Source and original response; requested change or reported problem; likely underlying need (mark an inference as likely); open question or check; next action and responsible role; existing work item to update, or new follow-up title and work type; decision still pending.
+
+Practice responses:
+1. Community coordinator: “Please send a text as soon as someone books. People keep asking whether their place is saved.”
+2. Workshop host: “Please show the workshop date and start time on the confirmation screen. Attendees sometimes arrive at the wrong time.”
+3. Newsletter editor: “The booking link in our newsletter draft gives me a missing-page message.”
+
+Example follow-ups:
+1. Task — Decide how booking confirmation should reach attendees. Likely need: clear, timely confirmation of a reserved place. Open question: required channel and timing. Next action: product owner asks the coordinator, considers contact and delivery constraints, and records the decision.
+2. Candidate Story — Show workshop date and start time on booking confirmation. Likely need: attendees have the correct session time after booking. Next action: product owner checks the existing screen with the team, confirms the information needed, and decides the candidate’s backlog disposition.
+3. Task — Investigate booking link in newsletter draft. Likely need: readers reach the booking page. Open question: exact link and intended destination. Next action: obtain the link, test it, and record what opens.
+
+Final check: Does each follow-up preserve the original response? Is the inferred need distinguished from what the stakeholder actually said? Could someone carry out the next action without attending the review? Has any proposed change been mistaken for an approved sprint commitment?
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,30 @@
+Agile Project Management with Jira and Confluence — Lesson 12: Guided build: Jira configuration
+Resource: Training project build record
+Purpose: Record the actual saved configuration and the checks performed during independent practice.
+
+Scenario or charter reference: __________
+Jira site and project name: __________
+Actual project key: __________
+Project configuration selected earlier: __________
+Confirmed project type in Jira: __________
+Backlog available: Yes / No
+Sprints enabled for the selected setup: Yes / No
+Work types present: Epic / Story / Task / Bug; differences: __________
+Workflow checked separately for Story, Task, and Bug: __________
+Saved statuses and allowed transitions: __________
+In review mapped to visible board column: Yes / No; column: __________
+Saved space access level: __________
+Administrator account or role holder confirmed: __________
+Member account or role holder confirmed: __________
+Viewer account or role holder confirmed, if used: __________
+Accounts have the required Jira app access: __________
+Actual epic key: __________
+Story key and saved parent: __________
+Sample-data task key and saved parent: __________
+Simulated-report bug key and saved parent: __________
+Verification task key, status, and completed checks: __________
+Evidence captured after saving: Details / Workflows / Board mapping / Access / Epic and related items
+Outstanding configuration or access checks: __________
+Independent practice: revisit settings, trace one item's type and parent, check available transitions, compare saved roles with the team agreement, and reconcile captured evidence with live settings.
+
+Verified course plan date: 2026-11-04

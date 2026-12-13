@@ -1,0 +1,16 @@
+{
+  "case": "LIBRARY-OFFLINE-1",
+  "kind": "clean-paper-rehearsal",
+  "reviewer_role": "Service manager",
+  "steps": [
+    "record-intake",
+    "record-progress",
+    "link-criterion-evidence",
+    "request-review",
+    "record-review-decision",
+    "move-done-only-if-accepted"
+  ],
+  "failed_check_route": "Keep out of Done; preserve failed condition, steps, observation and investigation owner; consult service manager",
+  "premature_done_route": "Preserve history; ask authorized owner for available correction; do not invent an enforced Jira gate",
+  "access_denied_route": "Ask authorized owner; do not copy restricted content"
+}

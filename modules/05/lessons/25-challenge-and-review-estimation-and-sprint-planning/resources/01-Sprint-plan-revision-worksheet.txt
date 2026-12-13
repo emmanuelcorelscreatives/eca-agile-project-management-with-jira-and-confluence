@@ -1,0 +1,26 @@
+Agile Project Management with Jira and Confluence — Lesson 25: Challenge and review: Estimation and sprint planning
+Resource: Sprint plan revision worksheet
+Purpose: Record a capacity or dependency change and check that the revised selection, goal, and decision agree.
+
+Sprint: __________
+Original goal: __________
+Original planning allowance: __________
+Original selected items and estimates: __________
+Changed assumption (availability or dependency): __________
+Evidence or reported update: __________
+Revised planning allowance, if capacity changed: __________
+Items kept, with estimates: __________
+Items moved to backlog, with reasons: __________
+Items brought into sprint, with estimates and readiness checked: __________
+Revised selected total: __________
+Revised goal, or reason the original goal still fits: __________
+Material dependency and linked blocking item: __________
+Dependency status, expected timing, and follow-up: __________
+Where the decision and its reason were recorded: __________
+Final checks: selected total fits revised allowance [ ]; selected work supports stated goal [ ]; material dependencies remain visible [ ].
+
+Worked absence example: Original allowance 16; selected request screen 5, save request 3, in-app confirmation 3, email confirmation 5. Revised allowance 11. Move email confirmation 5 to backlog. Remaining total 11. Original customer-facing goal remains. In-app confirmation stays linked as blocked by confirmation response mapping.
+
+Worked failed-dependency alternative: Starting from the revised 11-point selection, response mapping will not arrive during the sprint. Move in-app confirmation 3 to backlog; retain its blocking link. Bring in ready cancellation test cases 3. Selected total remains 11. Revised goal: Prepare cancellation submission and persistence for integration testing.
+
+Verified course plan date: 2026-11-04

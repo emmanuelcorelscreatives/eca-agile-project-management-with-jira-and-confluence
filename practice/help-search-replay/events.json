@@ -1,0 +1,26 @@
+[
+  {
+    "card": 1,
+    "action": "start_search"
+  },
+  {
+    "card": 2,
+    "action": "published_sample"
+  },
+  {
+    "card": 3,
+    "action": "draft_access_denied"
+  },
+  {
+    "card": 4,
+    "action": "reject_draft_visibility"
+  },
+  {
+    "card": 5,
+    "action": "report_draft_leak"
+  },
+  {
+    "card": 6,
+    "action": "published_checks_pass"
+  }
+]

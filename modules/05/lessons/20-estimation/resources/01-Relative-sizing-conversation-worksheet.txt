@@ -1,0 +1,19 @@
+Agile Project Management with Jira and Confluence — Lesson 20: Estimation
+Resource: Relative sizing conversation worksheet
+Purpose: Give the team a reusable record of comparisons and the uncertainty behind them.
+
+Item: __________
+Acceptance conditions reviewed together: __________
+Small reference item and its team-agreed size: __________
+How is this item smaller or larger? Consider the full work, including checks and exceptions: __________
+Different sizes suggested and the assumptions behind them: __________
+Question resolved during discussion: __________
+Team-agreed relative size, if ready: __________
+Assumption that would trigger another sizing conversation: __________
+If not ready to size, the question to record on the Jira item: __________
+
+Example: Filter requests by status | Reference: Show request status, 2 | Suggested sizes: 3 if all requests have a status; 8 if older requests require data changes | Clarified scope: include requests with no recorded status as a filter option | Example agreed size: 5 | Revisit if older request data needs changes before filtering works.
+
+Keep point values attached to work items, not to individual performance.
+
+Verified course plan date: 2026-11-04

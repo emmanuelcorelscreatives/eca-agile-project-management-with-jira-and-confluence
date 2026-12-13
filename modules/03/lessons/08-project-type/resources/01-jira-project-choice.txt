@@ -1,0 +1,18 @@
+Agile Project Management with Jira and Confluence — Lesson 8: Project type
+Resource: jira-project-choice.txt
+Purpose: Reusable decision record for selecting a Jira training-space configuration without confusing a proposed setup with a created one.
+
+Training need: one onboarding-improvement team; simulated sprint and backlog
+Proposed space name: Onboarding Delivery Training
+Proposed configuration: Jira Cloud; software Scrum template; team-managed
+Reason: one team needs a self-contained space for sprint planning; shared configuration is not required for this training example
+Scrum template in authorized Jira site: pending check
+Create space available to account: pending check
+Jira plan: pending authorized confirmation
+Proposed key: review Jira-generated key before creation
+No creation access: request a matching space or authorization from the Jira administrator
+No Scrum template: use a clearly labeled training worksheet or fixture until authorized setup is available
+Restricted roles on Jira Free: simulation only; do not describe them as enforced access
+Decision status: configuration selected; creation pending the checks above
+
+Verified course plan date: 2026-11-04

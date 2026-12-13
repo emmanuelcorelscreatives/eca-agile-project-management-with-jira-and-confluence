@@ -1,0 +1,11 @@
+{
+  "case": "LIBRARY-OFFLINE-1",
+  "kind": "clean-paper-rehearsal",
+  "reviewer_role": "Service manager",
+  "steps": [
+    "record-intake",
+    "record-progress",
+    "link-criterion-evidence",
+    "move-done-on-implementation"
+  ]
+}

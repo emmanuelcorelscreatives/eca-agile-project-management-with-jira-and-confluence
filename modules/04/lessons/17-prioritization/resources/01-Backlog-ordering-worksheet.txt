@@ -1,0 +1,15 @@
+Agile Project Management with Jira and Confluence — Lesson 17: Prioritization
+Resource: Backlog ordering worksheet
+Purpose: Practice and record a relative ordering decision without turning it into a delivery commitment.
+
+For each existing item, note: customer or business value; risk reduced by doing it sooner; risk of waiting; apparent effort described in everyday terms; and the assumption most likely to change its position.
+
+Compare neighboring items: Why does the higher item come first? What new fact would reverse the pair? Write one sentence that a teammate could use to reconsider the decision.
+
+Worked example, before the payment-pilot change: 1. Show a booking confirmation — current booking value, relatively small work. 2. Prevent a duplicate charge on checkout retry — serious future payment risk, more involved work; assumes paid checkout is later. 3. Search workshops by topic — useful customer value, substantial work. 4. Refresh booking-page banner colors — smaller work, no observed booking problem in this example.
+
+Changed assumption: Paid checkout opens before the next review. Move duplicate-charge protection above confirmation; retain the other pairwise decisions. Record the changed assumption alongside the decision.
+
+Jira Cloud reference: A Scrum backlog supports drag-and-drop ranking within the backlog. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/use-your-scrum-backlog?utm_source=openai)) Rank and a work item's Priority label can express different things; ranking distinguishes the order of items even when their Priority labels match. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/rank-an-issue/?utm_source=openai)) Ranking requires the relevant permissions and ranking to be enabled. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/rank-an-issue/?utm_source=openai)) Jira work-item comments provide a place to record the reason for a changed order, and comments appear in the item's Activity section. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/watch-share-and-comment-on-a-work-item/?utm_source=openai))
+
+Verified course plan date: 2026-11-04

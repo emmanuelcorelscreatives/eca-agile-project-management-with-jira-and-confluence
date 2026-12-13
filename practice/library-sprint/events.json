@@ -1,0 +1,50 @@
+[
+  {
+    "sequence": 1,
+    "day": 1,
+    "item": "LIB-1",
+    "to": "In progress"
+  },
+  {
+    "sequence": 2,
+    "day": 2,
+    "item": "LIB-1",
+    "to": "In review"
+  },
+  {
+    "sequence": 3,
+    "day": 3,
+    "item": "LIB-1",
+    "to": "Done"
+  },
+  {
+    "sequence": 4,
+    "day": 3,
+    "item": "LIB-2",
+    "to": "In progress"
+  },
+  {
+    "sequence": 5,
+    "day": 4,
+    "item": "LIB-2",
+    "to": "In review"
+  },
+  {
+    "sequence": 6,
+    "day": 5,
+    "item": "LIB-2",
+    "to": "Done"
+  },
+  {
+    "sequence": 7,
+    "day": 6,
+    "item": "LIB-3",
+    "to": "In progress"
+  },
+  {
+    "sequence": 8,
+    "day": 8,
+    "item": "LIB-3",
+    "to": "Blocked"
+  }
+]

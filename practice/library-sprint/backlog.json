@@ -1,0 +1,74 @@
+[
+  {
+    "id": "LIB-1",
+    "parent": "LIB-0",
+    "rank": 1,
+    "type": "Story",
+    "title": "Request pickup email for an eligible synthetic ready event",
+    "points": 3,
+    "planned_hours": 8,
+    "criteria": [
+      {
+        "id": "LIB-1-AC1",
+        "text": "Eligible synthetic ready event produces one service request"
+      },
+      {
+        "id": "LIB-1-AC2",
+        "text": "Service rejection is recorded; acceptance is not receipt or reading"
+      }
+    ]
+  },
+  {
+    "id": "LIB-2",
+    "parent": "LIB-0",
+    "rank": 2,
+    "type": "Story",
+    "title": "Show service-rejected requests to staff",
+    "points": 2,
+    "planned_hours": 6,
+    "criteria": [
+      {
+        "id": "LIB-2-AC1",
+        "text": "Synthetic rejected request is visible with a reason"
+      },
+      {
+        "id": "LIB-2-AC2",
+        "text": "Staff can distinguish service acceptance from delivery"
+      }
+    ]
+  },
+  {
+    "id": "LIB-3",
+    "parent": "LIB-0",
+    "rank": 3,
+    "type": "Story",
+    "title": "Demonstrate staff exception handoff",
+    "points": 3,
+    "planned_hours": 12,
+    "criteria": [
+      {
+        "id": "LIB-3-AC1",
+        "text": "Staff role follows the exception route using synthetic data"
+      },
+      {
+        "id": "LIB-3-AC2",
+        "text": "Reviewer records the demonstrated handoff"
+      }
+    ]
+  },
+  {
+    "id": "LIB-4",
+    "parent": "LIB-0",
+    "rank": 4,
+    "type": "Story",
+    "title": "Review proposed patron-contact data flow",
+    "points": 2,
+    "planned_hours": 4,
+    "criteria": [
+      {
+        "id": "LIB-4-AC1",
+        "text": "Privacy steward reviews the proposed data flow before any real-data use"
+      }
+    ]
+  }
+]

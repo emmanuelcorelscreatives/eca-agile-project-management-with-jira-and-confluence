@@ -1,0 +1,67 @@
+Agile Project Management with Jira and Confluence — Lesson 28: Change control
+Resource: Urgent Scope Decision Record
+Purpose: Provide a reusable structure for documenting an urgent request, its authorized decision, the planned-work trade-off, and the effect on the sprint goal before Jira scope is changed.
+
+URGENT SCOPE DECISION RECORD
+
+Decision date:
+Request:
+Requested by:
+Reason for urgency:
+Decision maker:
+Decision: Approve / Decline / Defer / Request more information
+Reason for decision:
+
+PLANNED-WORK EFFECT
+Work entering the sprint:
+Estimate or size:
+Work leaving the sprint:
+Estimate or size:
+Skills or dependency check:
+Capacity effect:
+
+SPRINT-GOAL EFFECT
+Sprint goal before the decision:
+Effect: Unchanged / Narrowed / Threatened / Obsolete
+Explanation:
+Decision-maker confirmation:
+
+JIRA UPDATES
+Decision recorded on work item:
+Work item added to sprint:
+Work item returned to backlog:
+Context added to deferred item:
+Final sprint contents checked against decision: Yes / No
+
+COMPLETED EXAMPLE
+
+Decision date: 4 Nov 2026
+Request: Add a required privacy-consent checkbox before booking submission.
+Requested by: Priya Nair, Compliance Lead
+Reason for urgency: Required for launch compliance.
+Decision maker: Maya Chen, Product Owner
+Decision: Approve BOOK-31 for Booking Sprint 4.
+Reason for decision: Consent is required for a compliant booking.
+
+Planned-work effect:
+Work entering the sprint: BOOK-31 Require privacy consent before booking submission
+Estimate or size: 3 points
+Work leaving the sprint: BOOK-24 Add booking to calendar
+Estimate or size: 3 points
+Skills or dependency check: Same application area; no new external dependency.
+Capacity effect: Three points enter and three points leave.
+
+Sprint-goal effect:
+Sprint goal before the decision: Enable customers to complete a compliant workshop booking and receive confirmation.
+Effect: Unchanged
+Explanation: BOOK-31 supports compliant booking. Calendar download is optional to the goal.
+Decision-maker confirmation: Approved by Maya Chen, Product Owner.
+
+Jira updates:
+Decision recorded on work item: BOOK-31
+Work item added to sprint: BOOK-31
+Work item returned to backlog: BOOK-24
+Context added to deferred item: Yes
+Final sprint contents checked against decision: Yes
+
+Verified course plan date: 2026-11-04

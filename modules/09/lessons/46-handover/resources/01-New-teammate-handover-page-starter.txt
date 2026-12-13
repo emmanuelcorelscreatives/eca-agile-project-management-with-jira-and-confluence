@@ -1,0 +1,43 @@
+Agile Project Management with Jira and Confluence — Lesson 46: Handover
+Resource: New-teammate handover page starter
+Purpose: A fill-in page structure for published, linked operating instructions and a safe recovery route. Confluence pages support publishing and version history; Confluence can link to Jira work; Jira transitions depend on workflow and permissions; Jira activity records item changes. ([support.atlassian.com](https://support.atlassian.com/confluence-cloud/docs/create-edit-and-publish-a-page/?utm_source=openai))
+
+Page title: Working on [team or product] items
+Page owner: [role or named contact]
+Review this page: After a change to the team's process, access, or completion standard; owner checks links and instructions and publishes an update.
+Start here: [link to team agreement] | [link to Jira backlog] | [link to decision log]
+
+How work enters
+1. Find the request in the Jira backlog. If it arrived elsewhere, ask [priority owner] to record it and clarify its priority.
+2. Read the user need, acceptance conditions, relevant decision, and dependencies.
+3. Ask [clarification contact] about missing information before starting. [Team or role] confirms that the item is ready to take on.
+
+Progress and acceptance
+1. Confirm the assigned owner and the item's current status.
+2. When work actually begins, use an available transition to the appropriate status.
+3. Keep the item current with the latest meaningful check, blocker, and link to evidence.
+4. Request review from [review role]. Mark complete only after acceptance conditions and the team's completion standard have been met.
+
+Team routines
+Daily coordination: Before the check, update your item. Bring progress toward the sprint goal, your next action, and blockers needing help.
+Refinement: Bring unclear upcoming work and questions for [priority owner].
+Planning: Bring a proposed goal, available capacity, and work that supports the goal.
+Review: Show the outcome and its acceptance evidence; identify incomplete work.
+Retrospective: Bring one observation about the team's process and where it affected the work.
+Routine record locations: Jira item for item status and checks; [decision-log page] for consequential decisions; [stakeholder-update page] for the agreed stakeholder update.
+
+Exceptions
+Failed acceptance check: Do not mark the item complete. Record the failed condition, observed result, repeat steps, evidence location, and investigation owner. Tell [priority owner] if the expected outcome or sprint goal may change.
+Blocking dependency: Record what is needed, its owner, and the next check-in. Raise the blocker at daily coordination.
+Urgent new request: Record the request. Ask [priority owner] to decide priority and sprint-goal impact before changing committed work.
+Unavailable Jira transition: Leave the last accurate status in place. Record the intended move and any error shown. Ask [project administrator or team contact] to check access and workflow.
+Inaccessible linked record: Report the failing link to [space or project contact] and request appropriate access; do not copy restricted content to bypass access controls.
+
+Return to a known-good state
+After a failed work-item check: Stop the completion move. Preserve the failed-check record. Compare the item with its acceptance conditions and linked decision. Identify the last passing check. Agree on a fix or requirement decision with its owner, repeat the check, record evidence, then request acceptance again.
+After an incorrect handover-page edit: Ask the page owner to compare published versions and restore the last approved instructions. Separately inspect the Jira item's activity history and correct the item through an allowed action with its owner.
+
+Handover test
+Using one actual training item, can a new teammate find its entry point, owner, acceptance conditions, decision, next valid action, evidence location, and exception contact? Record any missing answer for the page owner; update and republish the guide after resolving it.
+
+Verified course plan date: 2026-11-04

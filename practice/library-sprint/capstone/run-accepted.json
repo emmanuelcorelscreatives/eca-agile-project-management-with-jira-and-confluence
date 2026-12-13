@@ -1,0 +1,14 @@
+{
+  "case": "LIBRARY-OFFLINE-1",
+  "kind": "supplied-fictional-clean-copy-not-an-event",
+  "item_ref": "../backlog.json#/0",
+  "evidence_refs": [
+    "../evidence.json#/0",
+    "../evidence.json#/1"
+  ],
+  "reviewer_role": "Service manager",
+  "decision": "accepted",
+  "requested_state": "Done",
+  "independent_person_executed": false,
+  "jira_key_generated": false
+}

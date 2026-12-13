@@ -1,0 +1,50 @@
+Agile Project Management with Jira and Confluence — Lesson 11: Permissions
+Resource: access-check.txt
+Purpose: Map team responsibilities to Jira access and separate observed permissions from intended or simulated assignments.
+
+JIRA ACCESS CHECK
+
+Selected configuration: [team-managed / company-managed]
+Jira plan, if known: [Free / Standard or higher / not checked]
+Team-managed space access level, if applicable: [Open / Limited / Private / not observed]
+
+For each role, copy and complete this block:
+Scenario role: [role from team agreement]
+Required work actions: [specific actions]
+Required configuration actions: [specific actions, or none]
+Intended Jira role or permission holder: [role or scheme entry]
+Training account’s visible role or permission: [what was actually observed, or not observed]
+Evidence status: [observed / planned / simulated]
+Who can confirm or make an authorized change: [accountable administrator]
+
+EXAMPLE MAPPING — NOT A LIVE ASSIGNMENT
+Scenario role: Delivery contributor
+Required work actions: Create and edit work items; comment; move items through the agreed workflow.
+Required configuration actions: None.
+Intended Jira role or permission holder: Team-managed Member; for company-managed, verify the relevant permission-scheme grants.
+Training account’s visible role or permission: Not observed in this example.
+Evidence status: Simulated.
+
+Scenario role: Project setup owner
+Required work actions: Review project work as needed.
+Required configuration actions: Manage project access and project configuration.
+Intended Jira role or permission holder: Team-managed Administrator; for company-managed, verify administrator permissions and who can change the scheme.
+Training account’s visible role or permission: Not observed in this example.
+Evidence status: Planned.
+
+Scenario role: Reviewing sponsor
+Required work actions: Inspect progress and provide feedback without editing work items.
+Required configuration actions: None.
+Intended Jira role or permission holder: Check team-managed Viewer permissions AND the space access level; for company-managed, inspect the permission scheme.
+Training account’s visible role or permission: Not applicable to this role mapping.
+Evidence status: Simulated.
+
+FINAL CHECK
+[ ] Contributors’ ordinary actions are supported by the intended access.
+[ ] Configuration changes have an accountable administrator.
+[ ] The space access level or company-managed permission scheme has been checked.
+[ ] The training account’s access is recorded as observed only when it was actually seen.
+[ ] Any restriction not technically enforced is identified as a working rule or simulation.
+[ ] Jira app access is considered where required.
+
+Verified course plan date: 2026-11-04

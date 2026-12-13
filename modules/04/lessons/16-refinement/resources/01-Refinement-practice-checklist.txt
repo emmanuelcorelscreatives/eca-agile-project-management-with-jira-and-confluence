@@ -1,0 +1,13 @@
+Agile Project Management with Jira and Confluence — Lesson 16: Refinement
+Resource: Refinement practice checklist
+Purpose: A reusable check for splitting a broad story and recording a genuine blocker.
+
+□ Read the broad story and list distinct results a person could use or review.
+□ Give each smaller story one outcome and a clear boundary; check that the original scope is covered without overlap.
+□ In a Jira Scrum backlog, open a work item to inspect and edit its details. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/use-your-scrum-backlog?utm_source=openai))
+□ Use the backlog’s create control to add a separate story or task when a clean description is useful. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/create-a-work-item-and-a-subtask/?utm_source=openai))
+□ If using “Split work item,” inspect copied details and rewrite any scope that no longer belongs. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/use-your-scrum-backlog))
+□ Name the exact decision or work that prevents another item from being clarified or completed. Jira supports directional “is blocked by” and “blocks” links. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/link-issues/?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))
+□ From a work item detail view, add a linked work item and check the saved relationship’s direction. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/link-issues/?trk=article-ssr-frontend-pulse_little-text-block))
+
+Verified course plan date: 2026-11-04

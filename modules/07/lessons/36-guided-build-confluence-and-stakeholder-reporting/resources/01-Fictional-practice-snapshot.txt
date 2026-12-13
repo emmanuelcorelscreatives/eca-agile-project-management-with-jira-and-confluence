@@ -1,0 +1,26 @@
+Agile Project Management with Jira and Confluence — Lesson 36: Guided build: Confluence and stakeholder reporting
+Resource: Fictional practice snapshot
+Purpose: Provide clearly fictional input for reproducing the two-page build without implying that these are results from a live Jira project.
+
+TRAINING EXERCISE — FICTIONAL APPOINTMENT-REMINDER SNAPSHOT
+
+Sprint goal: Make an opt-in email reminder ready for pilot review.
+Reporting point: End of the simulated sprint.
+
+Practice work item: Email opt-in behavior
+Practice state: Done
+Practice test note: An opted-in account receives the reminder email; an opted-out account does not. This note supports those two checks, not approval of the entire pilot.
+
+Practice work item: Consent wording review
+Practice state: In Progress
+Practice evidence: No completed wording review is recorded in this snapshot.
+
+Practice decision: Should the first reminder pilot be staff-only or include a limited customer group?
+Decision owner: Product owner.
+Needed by: Before pilot invitations are sent.
+Decision state: Pending.
+Recorded outcome: Not decided.
+
+For a live training project, replace every practice work item and evidence reference with the corresponding record you can actually inspect. Copy real Jira and Confluence links; do not construct issue addresses from these fictional names.
+
+Verified course plan date: 2026-11-04

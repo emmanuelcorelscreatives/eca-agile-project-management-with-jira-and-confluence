@@ -1,0 +1,53 @@
+Agile Project Management with Jira and Confluence — Lesson 49: Challenge and review: Capstone operating guide
+Resource: New-teammate work-path rehearsal
+Purpose: Record an independent handover test, the repair, and the repeat check without treating an assumed outcome as evidence.
+
+Practice request: ____________________
+Published guide and version: ____________________
+Team agreement and designated reviewer role: ____________________
+Reviewer’s access level: ____________________
+
+Expected path
+Intake location and required request details: ____________________
+Progress status and evidence location: ____________________
+Acceptance conditions, decision maker, and decision record: ____________________
+Condition for moving to Done: ____________________
+
+First independent run
+Jira work-item key assigned during the run: ____________________
+Intake action observed and evidence: ____________________
+Progress action observed and evidence: ____________________
+Acceptance action observed and evidence: ____________________
+First point where the teammate stopped, guessed, or followed an incorrect instruction: ____________________
+Actual item status at that point: ____________________
+
+Repair
+Cause: guide instruction / link / access / configuration / other: ____________________
+Authorized owner of the repair: ____________________
+Published guide version or approved configuration change: ____________________
+Recovery route for any item put in the wrong state: ____________________
+Remaining process reliance or limitation: ____________________
+
+Independent repeat run
+Fresh request and Jira-assigned key: ____________________
+Could the teammate complete intake without help? Evidence: ____________________
+Could the teammate record progress without help? Evidence: ____________________
+Was a reviewer decision actually recorded? Location: ____________________
+Does the final status agree with that decision? ____________________
+Could the teammate open every required guide and evidence link? ____________________
+Unresolved break and owner, if any: ____________________
+
+Integrated review
+Subject competence: ____ / 25
+Integration: ____ / 25
+Validation and failure handling: ____ / 25
+Decision quality: ____ / 15
+Handover: ____ / 10
+Total: ____ / 100
+All course-specific acceptance conditions met? ____
+Material integrity errors corrected? ____
+Unsafe access behavior corrected? ____
+Unsupported conclusions corrected? ____
+Suggested readiness check: at least 70 / 100, every course-specific acceptance condition met, and required corrections completed.
+
+Verified course plan date: 2026-11-04

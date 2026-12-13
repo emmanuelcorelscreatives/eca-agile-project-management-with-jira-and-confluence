@@ -1,0 +1,51 @@
+Agile Project Management with Jira and Confluence — Lesson 33: Linking
+Resource: Linking verification checklist
+Purpose: Verify that a Confluence page, its Jira work item, and supporting evidence form a navigable path for an authorized reader.
+
+LINKING VERIFICATION CHECKLIST
+
+Record one relationship per copy of this checklist.
+
+Source Confluence page:
+Jira work item key:
+Jira work item summary:
+Evidence page:
+Evidence file or record:
+Authorized reader used for the check:
+Date checked:
+
+LINK CREATION
+[ ] The source page contains a direct link to the individual Jira work item.
+[ ] The visible Jira link includes the work item key and a meaningful summary.
+[ ] The Jira work item contains a link back to the relevant Confluence page.
+[ ] The evidence page identifies the Jira work item it supports.
+[ ] The source page contains a descriptive link to the evidence.
+[ ] Link text describes the destination instead of using labels such as Click here.
+[ ] Content was linked rather than copied into a second source.
+
+NAVIGATION CHECK
+[ ] From the source page, the Jira link opens the intended work item.
+[ ] The opened Jira key and summary match the source page.
+[ ] From Jira, the Confluence link opens the intended page.
+[ ] From the source page, the evidence link opens the intended file or record.
+[ ] The evidence file name, Jira key, and description refer to the same work.
+
+READER-ACCESS CHECK
+[ ] An authorized reader can open the source Confluence page.
+[ ] The same reader can open the Jira work item.
+[ ] The same reader can follow the Jira link back to Confluence.
+[ ] The same reader can open the supporting evidence.
+[ ] Any failed access check has an identified owner for correction.
+
+EXAMPLE
+Source Confluence page: Requirements - Checkout address validation
+Jira work item key: CHK-24
+Jira work item summary: Validate shipping address before payment
+Evidence page: Sprint evidence
+Evidence file or record: CHK-24-address-validation.png
+Page to Jira: Pass
+Jira to page: Pass
+Evidence opens: Pass
+Authorized-reader check: Pass
+
+Verified course plan date: 2026-11-04

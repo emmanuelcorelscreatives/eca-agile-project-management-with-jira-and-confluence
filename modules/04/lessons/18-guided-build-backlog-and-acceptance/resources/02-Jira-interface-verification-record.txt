@@ -1,0 +1,9 @@
+Agile Project Management with Jira and Confluence — Lesson 18: Guided build: Backlog and acceptance
+Resource: Jira interface verification record
+Purpose: Learner reference links for Jira backlog, work-item descriptions, epic membership and relative ordering.
+
+Jira Cloud's Scrum backlog supports creating work items in the backlog and opening them for review. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/use-your-scrum-backlog)) The create experience provides Title and Description fields and allows selection of a work type. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/create-a-work-item-and-a-subtask/)) A work item's Description can hold the detailed text reviewed in the lesson. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/update-a-work-items-details/)) A team-managed backlog supports assigning work items to an epic through its epic panel. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/enable-the-backlog/)) Dragging work items within a backlog changes their relative rank; rank is distinct from the Priority field. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/rank-an-issue/))
+
+These are reference descriptions, not evidence that your account supports every action or that a check was executed in your project. UI labels and permissions may vary; use authorized training access and record the interface you actually see.
+
+Verified course plan date: 2026-11-04

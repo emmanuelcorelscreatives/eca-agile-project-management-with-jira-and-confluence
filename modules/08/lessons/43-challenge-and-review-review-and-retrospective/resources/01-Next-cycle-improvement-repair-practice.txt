@@ -1,0 +1,14 @@
+Agile Project Management with Jira and Confluence — Lesson 43: Challenge and review: Review and retrospective
+Resource: Next-cycle improvement repair practice
+Purpose: Practice turning a vague retrospective follow-up into an owned action with a repeatable check.
+
+Practice record: One booking-confirmation story returned for clarification because expected behavior for a customer with no email address had not been agreed. Existing action: “Improve story quality next sprint.” Three booking-confirmation stories are queued for the next cycle. Nina Patel, the product owner, has accepted responsibility for clarifying the expected behavior.
+
+Repaired action: Before implementation starts on each of the first three queued booking-confirmation stories, agree on and record an example for a customer with no email address, including the expected outcome.
+Owner: Nina Patel, product owner.
+Check: At the next-cycle review, inspect those three stories. Using their acceptance conditions and recorded activity, count how many had the agreed example before implementation started. Record the actual count and story references. Target: three of three. Leave the result blank until the check occurs.
+Correction rationale: The review recorded a missing-email clarification on one story. Earlier agreement on that case is worth testing; the record does not establish a general story-quality problem.
+
+For your own action, fill in: Recorded observation: _____. Proposed change: _____. Named owner who accepts it: _____. Items or events to inspect: _____. Deadline or review point: _____. Observable condition: _____. Target and denominator: _____. Place to record the actual result: _____. Reason this change addresses the recorded observation: _____.
+
+Verified course plan date: 2026-11-04

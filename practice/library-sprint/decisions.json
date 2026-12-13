@@ -1,0 +1,16 @@
+[
+  {
+    "id": "D1",
+    "question": "Confirm one-branch email-only scope and pilot target",
+    "owner_role": "Branch manager",
+    "state": "pending",
+    "next_action": "Request confirmation; preserve draft charter"
+  },
+  {
+    "id": "D2",
+    "question": "Approve patron contact-data flow before real-data use",
+    "owner_role": "Privacy steward",
+    "state": "pending",
+    "next_action": "Review proposed flow; use synthetic data only"
+  }
+]

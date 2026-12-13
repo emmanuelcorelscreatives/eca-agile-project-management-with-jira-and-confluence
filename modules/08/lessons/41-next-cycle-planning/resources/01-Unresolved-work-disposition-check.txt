@@ -1,0 +1,20 @@
+Agile Project Management with Jira and Confluence — Lesson 41: Next-cycle planning
+Resource: Unresolved-work disposition check
+Purpose: Use at sprint close to keep unfinished work and new feedback available for a decision without changing the recorded sprint outcome.
+
+For each unfinished sprint item:
+[ ] Confirm its actual status and assignee.
+[ ] Record what is complete, what remains, and any blocker or pending decision.
+[ ] State its disposition: return to the backlog for consideration, or name a separately agreed destination.
+[ ] Do not change its status to Done merely to close the sprint.
+[ ] After closing, confirm the item is visible at the chosen destination with its status and ownership intact.
+[ ] Check the Sprint Report so the item remains part of the original sprint’s incomplete result.
+
+For new review feedback:
+[ ] Create or identify a separate work item when the feedback describes new work.
+[ ] Record what was requested and what still needs clarification or a decision.
+[ ] Identify who will follow up if that person has been agreed; otherwise leave ownership open for a decision.
+[ ] Do not describe new feedback as unfinished work from the closed sprint.
+[ ] Do not place work in another sprint merely because it is in the backlog.
+
+Verified course plan date: 2026-11-04

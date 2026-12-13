@@ -1,0 +1,18 @@
+{
+  "case": "LIBRARY-OFFLINE-1",
+  "kind": "simulated local audit input",
+  "columns": {
+    "To do": "To do",
+    "In progress": "In progress",
+    "In review": "Done",
+    "Blocked": "Blocked",
+    "Done": "Done"
+  },
+  "inspected_ids": [
+    "LIB-1",
+    "LIB-2",
+    "LIB-3",
+    "LIB-4"
+  ],
+  "permission_check": "NOT TESTED"
+}

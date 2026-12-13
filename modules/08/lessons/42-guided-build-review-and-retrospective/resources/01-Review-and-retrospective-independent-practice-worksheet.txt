@@ -1,0 +1,143 @@
+Agile Project Management with Jira and Confluence — Lesson 42: Guided build: Review and retrospective
+Resource: Review and retrospective independent-practice worksheet
+Purpose: Provides a second simulated sprint closeout for fifty minutes of independent practice.
+
+INDEPENDENT PRACTICE — NOTIFICATION PREFERENCES SPRINT 4
+
+Suggested time: 50 minutes
+
+PRACTICE PLAN
+5 minutes: Read the stage brief and acceptance condition.
+10 minutes: Inspect the item evidence and classify each outcome.
+15 minutes: Draft the review record and preserve the unresolved-work disposition.
+10 minutes: Process the stakeholder response cards and define required follow-up.
+7 minutes: Write a process-cause hypothesis and a small improvement experiment.
+3 minutes: Compare the result with every stage acceptance condition.
+
+STAGE BRIEF
+Sprint: Notification Preferences Sprint 4
+Sprint end: November 18, 2026
+Sprint goal: Let customers stop nonessential product emails while preserving required security messages and producing an auditable preference-change event.
+
+ITEM EVIDENCE
+
+ARP-34 — Add marketing email preference toggle
+Status: Done
+Evidence:
+- An authenticated customer can turn marketing email off.
+- The saved preference remains off after signing out and returning.
+- Five supplied acceptance examples passed.
+Review decision: Accepted by Dana Ruiz on November 18, 2026.
+
+ARP-35 — Preserve required security alerts
+Status: Done
+Evidence:
+- Password-change alerts remain enabled when marketing email is off.
+- New-device alerts remain enabled when marketing email is off.
+- Four supplied security examples passed.
+Review decision: Accepted by Noor Patel on November 18, 2026.
+
+ARP-36 — Record preference-change audit event
+Status: In Review
+Evidence:
+- The event payload was implemented.
+- The logging schema was not approved before sprint close.
+- No validation result or acceptance decision is recorded.
+Existing disposition: Return to the backlog. Jordan Lee will obtain schema approval by November 20, 2026. Refine the item after approval before selecting it for another sprint.
+
+STAKEHOLDER RESPONSE CARDS
+
+Response A
+Source: Customer Support lead
+Response: Add a preference-center link to the unsubscribe confirmation so customers can review their remaining email settings.
+
+Response B
+Source: Legal reviewer
+Response: Required account-security messages must remain enabled when marketing messages are disabled.
+
+Response C
+Source: Product manager
+Response: Consider adding SMS preference controls in a future release.
+
+RETROSPECTIVE OBSERVATIONS
+- ARP-34 and ARP-35 had examples available before implementation was complete.
+- ARP-36 entered In Progress before the logging schema approver had been identified.
+- Schema approval was requested three days before the sprint ended.
+- Pairing between development and security helped ARP-35 finish its review one day early.
+
+STAGE ACCEPTANCE CONDITION
+The closeout is complete when:
+- Accepted and incomplete work are clearly separated.
+- Every review outcome points to supporting evidence.
+- Every response card has a disposition.
+- Actionable feedback has a traceable Jira follow-up.
+- Unresolved sprint work retains its recorded disposition, owner, and check date.
+- The retrospective contains an evidence-based process-cause hypothesis.
+- The improvement experiment states an action, one accountable owner, a duration, and a measurable check.
+
+BLANK SPRINT SUMMARY
+Sprint:
+End date:
+Goal:
+Result:
+Work inventory source:
+
+BLANK REVIEW RECORD
+Item:
+Review outcome:
+Evidence:
+Decision or disposition:
+
+Item:
+Review outcome:
+Evidence:
+Decision or disposition:
+
+Item:
+Review outcome:
+Evidence:
+Decision or disposition:
+
+BLANK FEEDBACK DISPOSITIONS
+Source:
+Response:
+Disposition:
+Follow-up or linked item:
+
+Source:
+Response:
+Disposition:
+Follow-up or linked item:
+
+Source:
+Response:
+Disposition:
+Follow-up or linked item:
+
+BLANK RETROSPECTIVE RECORD
+Observed evidence:
+1.
+2.
+3.
+
+Process-cause hypothesis:
+
+BLANK IMPROVEMENT EXPERIMENT
+Action:
+Owner:
+Start point:
+Duration:
+Measurable check:
+Target:
+
+FINAL ACCEPTANCE CHECK
+[ ] Accepted and incomplete outcomes are separated.
+[ ] Each outcome points to evidence.
+[ ] Every response card has a disposition.
+[ ] Actionable feedback has a Jira follow-up.
+[ ] ARP-36 retains its disposition, owner, and check date.
+[ ] The process-cause statement is identified as a hypothesis.
+[ ] The experiment has one owner.
+[ ] The experiment has a measurable check and target.
+
+Verified course plan date: 2026-11-04

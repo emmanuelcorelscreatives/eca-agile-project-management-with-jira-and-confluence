@@ -1,0 +1,45 @@
+Agile Project Management with Jira and Confluence — Lesson 1: Course Introduction and Landing-Page Video
+Resource: Course Environment Record
+Purpose: Record authorized training access, the working environment, and the learner’s starting readiness without storing credentials.
+
+COURSE ENVIRONMENT RECORD
+
+Use this worksheet only for an authorized training or sandbox environment. Do not record passwords, access tokens, recovery codes, or confidential production data.
+
+ENVIRONMENT
+Date checked: ______________________________
+Atlassian site: _____________________________
+Site web address: ___________________________
+
+ACCESS
+Jira access: [ ] Confirmed  [ ] Needs assistance
+Confluence access: [ ] Confirmed  [ ] Needs assistance
+Assigned role or access description: ______________________________
+Person or team responsible for access support: _____________________
+
+COURSE CONTAINERS
+Complete these fields when the course creates or assigns them.
+Jira space name: ____________________________
+Jira space key: _____________________________
+Confluence space name: ______________________
+
+STARTING SKILLS SELF-CHECK
+[ ] I can open and switch between browser tabs.
+[ ] I can select menus, buttons, and form fields.
+[ ] I can enter, edit, and save text in a web application.
+[ ] I can find content that I previously opened or saved.
+[ ] I recognize basic terms such as goal, stakeholder, task, status, deadline, and risk.
+
+SIMULATION BOUNDARY
+Evidence created during this course represents decisions and events inside a simulated sprint. It does not represent a live customer deployment or measured production outcome.
+
+READINESS CHECK
+[ ] I am working in the authorized course environment.
+[ ] I know where to request help if a required control is unavailable.
+[ ] I have not recorded a password, token, or confidential production information in this worksheet.
+
+Notes: __________________________________________________________
+________________________________________________________________
+________________________________________________________________
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,25 @@
+Agile Project Management with Jira and Confluence — Lesson 4: Delivery approach
+Resource: Delivery-approach decision worksheet
+Purpose: Help you apply the same comparison to your own case without copying the example’s conclusion.
+
+Case and intended outcome:
+
+Work arrival: What arrives continuously? What can wait briefly? Which interruptions truly cannot wait?
+
+Shared outcome: Can the team complete a usable improvement together, or is the work chiefly independent requests?
+
+Feedback: Who can assess a finished result, and how often can they do it meaningfully?
+
+Focus: What evidence suggests the team can, or cannot, sustain a short shared goal?
+
+Scrum-style fit: Which observations support short cycles, a shared goal, and regular review? Which observations weaken that fit?
+
+Flow fit: Which observations support pulling ready work as capacity opens and limiting work underway? Which observations weaken that fit?
+
+Choice and reasons: Choose one approach. Give two or three reasons drawn from the case, not from the approach’s name.
+
+Strongest alternative: What change in the work pattern would make the other approach a better fit?
+
+Review trigger: What repeated observation would prompt the team to revisit this choice?
+
+Verified course plan date: 2026-11-04

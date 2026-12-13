@@ -1,0 +1,11 @@
+Agile Project Management with Jira and Confluence — Lesson 35: Metrics
+Resource: Burndown reading worksheet
+Purpose: Practice separating a chart observation from a claim about completed outcomes.
+
+For your selected board and sprint, record: measurement unit ______; starting amount ______; ending amount ______; additions or removals during the sprint ______; incomplete work items ______; completed items whose acceptance evidence you checked ______. Write one sentence stating only what the chart and scope log show: ______. Write one separate sentence stating what the work-item evidence establishes about the sprint goal: ______.
+
+Example-data check: six items at the start + two added − seven moved to Done = one remaining. The rise from four to five on Wednesday is consistent with two additions and one completion. These are simulated figures, not a Jira project result.
+
+Reference basis: Jira’s classic report catalog is reached through Reports and More reports, and company-managed classic reports are board-specific. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/generate-a-report/)) A company-managed Scrum burndown is selected by sprint and estimation statistic, and its work-item set follows the board filter. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/view-and-understand-the-burndown-chart/)) Jira describes the red line as remaining work and the grey line as an ideal guideline. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/what-is-the-sprint-burndown-report/)) Its scope changes log identifies additions, removals, and estimation changes during a sprint. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/what-is-the-sprint-burndown-report/)) When the unit is work-item count, items receive equal weight in the report; the report’s tables provide completed and incomplete item detail. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/what-is-the-sprint-burndown-report/))
+
+Verified course plan date: 2026-11-04

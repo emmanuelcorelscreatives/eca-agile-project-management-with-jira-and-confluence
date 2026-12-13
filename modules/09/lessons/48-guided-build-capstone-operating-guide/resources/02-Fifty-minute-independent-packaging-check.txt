@@ -1,0 +1,11 @@
+Agile Project Management with Jira and Confluence — Lesson 48: Guided build: Capstone operating guide
+Resource: Fifty-minute independent packaging check
+Purpose: Practice a second evidence trail and leave an honest handover-check record.
+
+Minutes 0–10: Open the published guide and select another charter outcome and supporting work item. Confirm the item belongs to the intended Jira project.
+Minutes 10–20: Follow acceptance conditions and recorded simulated-sprint evidence; note the review decision without inferring acceptance from the workflow state.
+Minutes 20–30: Add or repair the second trace in the guide. Link the relevant decision entry and mark any missing record as an open action with an owner and next step.
+Minutes 30–40: Test destinations from the published page, including one stage entry and the recovery route. Correct source records before changing a summary that depends on them.
+Minutes 40–50: Inspect the page’s sharing audience, scan shared material for confidential values, confirm SIMULATED markings, and record the checks actually performed and those still outstanding.
+
+Verified course plan date: 2026-11-04

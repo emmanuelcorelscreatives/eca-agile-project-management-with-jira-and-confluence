@@ -1,0 +1,18 @@
+Agile Project Management with Jira and Confluence — Lesson 44: Project audit
+Resource: Project audit worksheet
+Purpose: Reusable record for checking a Jira project against its team agreement.
+
+Project or space: ______  Agreement page: ______  Audit date: ______  Auditor: ______
+Scope checked: workflow and board mapping ______; backlog sample or full population ______; people and permissions ______.
+
+For each finding, record:
+Area | Agreement rule | Observed Jira state | Work item or setting | Why the mismatch matters | Requested correction | Authorized owner | Open or closed | Repeat-check result
+
+Workflow checks: For each relevant work type, compare required statuses and transitions with View workflow. Compare statuses with board columns, including unmapped statuses. Inspect a sample of work items marked Done against the team’s completion standard.
+Backlog checks: Name the population or sample inspected. Open candidate items and check clarity, responsibility, and the agreed readiness details. Record unclear items without inventing missing requirements.
+Access checks: Compare People role membership with responsibilities. Have a Jira administrator inspect permission grants and use Permission Helper for a specific person, item, and permission when needed. Check both excessive and insufficient access.
+Close a finding only after repeating the check that revealed it. Keep any unresolved finding open with an owner and a precise next action.
+
+Official interface references: Company-managed board columns and unmapped statuses ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/configure-columns/?utm_source=openai)); work-item search ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/find-specific-issues/?utm_source=openai)); company-managed role membership ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/add-users-to-space-roles-in-your-space/?utm_source=openai)); permission schemes ([support.atlassian.com](https://support.atlassian.com/jira-cloud-administration/docs/grant-or-revoke-permissions-in-a-scheme/?utm_source=openai)); Permission Helper ([support.atlassian.com](https://support.atlassian.com/jira-cloud-administration/docs/use-the-jira-admin-helper/?utm_source=openai)).
+
+Verified course plan date: 2026-11-04

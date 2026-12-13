@@ -1,0 +1,12 @@
+Agile Project Management with Jira and Confluence — Lesson 9: Issue hierarchy
+Resource: Issue-type decision check
+Purpose: Help classify scenario work consistently without creating duplicate items.
+
+Before creating an item, search for an existing item describing the same work.
+Epic: Use for a larger outcome that groups several distinct pieces of work.
+Story: Use for one usable capability from a user’s point of view.
+Task: Use for necessary work that needs separate tracking but is not itself a user capability.
+Bug: Use for a reported failure of expected behavior, rather than a new capability.
+For a story, task, or bug contributing to an epic, set the appropriate Parent. Check that the child describes different work from its siblings; do not create a second type merely to repeat the same work.
+
+Verified course plan date: 2026-11-04

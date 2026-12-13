@@ -1,0 +1,36 @@
+Agile Project Management with Jira and Confluence — Lesson 7: Challenge and review: Project charter and ways of working
+Resource: Conflicting request practice card and decision worksheet
+Purpose: Practice comparing a changed requirement with a charter, tracing the actual and expected decision routes, and recording a defensible outcome.
+
+TRAINING SCENARIO
+Charter objective: Signed-in customers can check order status during a small pilot to reduce routine support contacts.
+Charter exclusion: Guest access is outside the pilot.
+Original agreement: Product owner and sponsor decide scope changes together.
+
+CHANGED INPUT
+Sales director: Add order-status lookup without sign-in, using only an order number, before the pilot. Treat this as required.
+Product owner: I sent the request to the team because the deadline is close. I did not request a security assessment.
+Sponsor response: Keep the pilot signed-in only. Guest lookup is not approved for this pilot. Product owner, bring a separate option after security review.
+
+YOUR DECISION WORKSHEET
+1. Which exact part of the request conflicts with the charter?
+2. What outcome does the requester hope to improve?
+3. What should the decision path have been, in order?
+4. What path actually occurred?
+5. Who supplies an assessment, who recommends a course, and who decides pilot scope?
+6. What is the recorded decision? What remains excluded?
+7. Why does the limitation remain? State the access question without claiming the guest idea can never work.
+8. Who owns the follow-up, and what will that person bring back?
+9. Rewrite the ambiguous agreement so the team knows what to do while a decision is pending.
+
+WORKED CHECK
+Conflict: A no-sign-in lookup crosses the pilot's guest-access exclusion, although answering status questions supports the broad business aim.
+Expected path: Product owner records and compares the request with the charter; security lead assesses guest access; product owner recommends a course to the sponsor; sponsor decides pilot scope; product owner records and communicates the decision before changed scope reaches the team.
+Observed path: Product owner passed the request toward the team without a security assessment or scope decision.
+Authority: Security lead assesses; product owner recommends and communicates; sponsor approves or declines changes to pilot scope.
+Decision: Keep the pilot signed-in only. Guest lookup is not approved for this pilot.
+Reason: Access to order status without sign-in needs assessment before guest access can be considered for scope. An order number alone raises a question about who may see an order's status.
+Follow-up: Product owner seeks a security assessment and brings a separate guest-lookup option to the sponsor. This is an evaluation step, not delivery approval.
+Revised rule: Product owner records proposed scope changes, checks them against the charter, consults the security lead about guest access, and recommends a course to the sponsor. Sponsor approves or declines changes to pilot scope. Until approval is recorded, guest access remains excluded and the team does not take it into the pilot. Product owner communicates the decision to the requester and team.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,11 @@
+Agile Project Management with Jira and Confluence — Lesson 27: Board hygiene
+Resource: Board update pocket checklist
+Purpose: A reusable check before and after changing a Jira work item.
+
+Before updating: What work have I actually observed? Which status matches that work under our team agreement? What completion condition, if any, remains open?
+
+Make the update: Open the work item and choose an available status from "Status"; on an active Scrum board, a permitted move between columns is another way to transition it. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/transition-an-issue/?utm_source=openai)) Add a concise comment stating the observation, evidence, and next check; select "Save" to publish a comment. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/use-smart-replies-in-issue-comments/?utm_source=openai)) If you have a genuine file that helps someone inspect the result, use "Add" then "Attachment". ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/add-files-images-and-other-content-to-describe-an-issue/?utm_source=openai))
+
+Verify: Reopen the item and confirm its displayed status. In "Activity", check the saved comment and, when needed, "History" for the status change. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/what-are-the-different-types-of-activity-on-an-issue/?utm_source=openai)) Leave the item unfinished while a required completion check remains open. If a transition is unavailable, do not claim it happened: Jira transitions depend on workflow and permission. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/transition-an-issue/?utm_source=openai))
+
+Verified course plan date: 2026-11-04

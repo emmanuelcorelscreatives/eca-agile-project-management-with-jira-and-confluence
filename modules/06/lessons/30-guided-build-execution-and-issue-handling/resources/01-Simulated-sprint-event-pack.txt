@@ -1,0 +1,19 @@
+Agile Project Management with Jira and Confluence — Lesson 30: Guided build: Execution and issue handling
+Resource: Simulated sprint event pack
+Purpose: Provides the ordered rehearsal inputs used in the demonstration and for a repeat run.
+
+Scenario: Internal help-article search for support agents.
+Sprint goal: Support agents can find published articles without seeing drafts.
+Stage acceptance condition: Draft articles do not appear in search results.
+Initial active-sprint work: Search published articles; Exclude draft articles; Record missing-result feedback. All begin in To Do.
+
+Card 1 — Day 1: Work begins on Search published articles. The next check is a published-article sample query. No acceptance check has passed yet.
+Card 2 — Day 2: A supplied controlled sample query returns a published article. This card establishes progress on that sample only; it says nothing about draft exclusion or other queries.
+Card 3 — Day 2: The person assigned to Exclude draft articles cannot access the approved draft test set. Access must be requested and checked again. Filter work has not begun.
+Card 4 — Day 3: A stakeholder urgently requests that search include drafts to increase the number of results. For this simulation, the product owner decides not to add draft visibility to the sprint. The published-only rule remains; a broader proposal can be reviewed separately.
+Card 5 — Day 3: Supplied test notes report that a draft article appears for a sample query. Treat this as a reported defect requiring investigation. For this simulation, the product owner decides to investigate it in the current sprint and defer Record missing-result feedback to the backlog. The access obstacle from card 3 remains unresolved.
+Card 6 — Day 4: Supplied checks for Search published articles show that the listed published-article queries return their expected published results. Those checks satisfy that item's rehearsal acceptance conditions. Card 6 does not resolve draft exclusion or the reported bug.
+
+End-state check: Search published articles may be Done on card 6's exercise evidence. Exclude draft articles remains blocked. The bug is in the sprint, assigned and unfinished. Record missing-result feedback is in the backlog with a recorded deferral decision. The sprint remains open and its goal is at risk, not achieved. Card numbers give simulated event order; Jira Activity shows when records were entered.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "T-LIB-1",
+    "case": "LIBRARY-OFFLINE-1",
+    "outcome": {
+      "ref": "../project.json#/outcome",
+      "quote": "Reduce pickup-status phone inquiries at one branch"
+    },
+    "item": {
+      "ref": "../backlog.json#/0",
+      "id": "LIB-1"
+    },
+    "criterion": {
+      "ref": "../backlog.json#/0/criteria/0",
+      "id": "LIB-1-AC1",
+      "quote": "Eligible synthetic ready event produces one service request"
+    },
+    "observation": {
+      "ref": "../evidence.json#/0",
+      "id": "E1"
+    },
+    "observation_gap": null,
+    "sprint": {
+      "ref": "../sprint.json#/id",
+      "id": "SIM-S1"
+    },
+    "status_event": {
+      "ref": "../events.json#/2",
+      "state": "Done"
+    },
+    "review": {
+      "ref": "../review.json#/accepted/0",
+      "decision": "accepted"
+    },
+    "live_report_section": "Sprint placement not confirmed.",
+    "decision_ref": "../decisions.json#/0",
+    "return_ref": "traces.json#/0"
+  },
+  {
+    "id": "T-LIB-3",
+    "case": "LIBRARY-OFFLINE-1",
+    "outcome": {
+      "ref": "../project.json#/outcome",
+      "quote": "Reduce pickup-status phone inquiries at one branch"
+    },
+    "item": {
+      "ref": "../backlog.json#/2",
+      "id": "LIB-3"
+    },
+    "criterion": {
+      "ref": "../backlog.json#/2/criteria/0",
+      "id": "LIB-3-AC1",
+      "quote": "Staff role follows the exception route using synthetic data"
+    },
+    "observation": null,
+    "observation_gap": "No acceptance observation linked.",
+    "sprint": {
+      "ref": "../sprint.json#/id",
+      "id": "SIM-S1"
+    },
+    "status_event": {
+      "ref": "../events.json#/7",
+      "state": "Blocked"
+    },
+    "review": {
+      "ref": "../review.json#/incomplete/0",
+      "decision": "incomplete"
+    },
+    "live_report_section": "Sprint placement not confirmed.",
+    "decision_ref": "../decisions.json#/0",
+    "return_ref": "traces.json#/1"
+  }
+]

@@ -1,0 +1,9 @@
+{
+ "capacity":[38,34],"capacity_percent":[76.0,68.0],
+ "badges":{"available_hours":34,"selected_hours":30,"spare_hours":4,"access":"not confirmed"},
+ "replan_points":[16,11,11],"remaining_count":1,"wednesday_count":5,
+ "service_request_goal_achieved":true,"done_but_not_accepted":["SR-22"],
+ "zero_case_experiment_percent":null,"bad_member_can_skip_review":true,
+ "fixed_member_cannot_complete":true,"fixed_member_can_start":true,"fixed_member_can_submit":true,
+ "fixed_designated_admin_can_complete":true,"retro_actual_result":null
+}

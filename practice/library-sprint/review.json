@@ -1,0 +1,17 @@
+{
+  "accepted": [
+    "LIB-1",
+    "LIB-2"
+  ],
+  "incomplete": [
+    {
+      "item": "LIB-3",
+      "owner_role": "Delivery lead",
+      "next_action": "Arrange a synthetic staff handoff demonstration next cycle; do not mark accepted",
+      "reason": "Reviewer unavailable; no completed handoff evidence"
+    }
+  ],
+  "disposition": "LIB-3 returns to backlog without losing blocker or evidence; LIB-4 remains unselected",
+  "goal_achieved": false,
+  "release_authorized": false
+}

@@ -1,0 +1,9 @@
+Agile Project Management with Jira and Confluence — Lesson 47: Decision defense
+Resource: Configuration decision defense worksheet
+Purpose: Help a teammate test the reasoning behind an existing Jira configuration without mistaking settings for delivery evidence.
+
+For each consequential choice, complete: 1. Choice made: ____ 2. Scenario need it serves: ____ 3. Configuration evidence to inspect: ____ 4. Evidence that the team used it as intended: ____ 5. Credible alternative and why it was not chosen here: ____ 6. Cost or limitation: ____ 7. Condition that would trigger reconsideration: ____ 8. Owner of any open question: ____.
+
+Apply the worksheet to space type, planning rhythm, workflow, and access. Keep an unconfirmed setting or outcome marked as a question until checked. Tool-behavior checks: team-managed configuration is local to its space, whereas company-managed configuration supports centrally administered shared standards. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/manage-and-administer-team-managed-projects/?utm_source=openai)) Team-managed sprint features are inspected through space settings and features. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/enable-agile-features-in-team-managed-projects/?utm_source=openai)) In team-managed spaces, both the access level and roles affect permissions; Jira Free does not allow editing space permissions or roles. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/manage-how-people-access-your-team-managed-project/?utm_source=openai)) Confluence pages can remain drafts until published. ([support.atlassian.com](https://support.atlassian.com/confluence-cloud/docs/create-edit-and-publish-a-page/?utm_source=openai))
+
+Verified course plan date: 2026-11-04

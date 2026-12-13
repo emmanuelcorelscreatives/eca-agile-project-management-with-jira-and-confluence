@@ -1,0 +1,7 @@
+Agile Project Management with Jira and Confluence — Lesson 48: Guided build: Capstone operating guide
+Resource: Official product documentation
+Purpose: Reference for the demonstrated page, linking, sharing, and work-item controls.
+
+Confluence pages can be created beneath existing content in the space tree. ([support.atlassian.com](https://support.atlassian.com/confluence-cloud/docs/create-edit-and-publish-a-page/?utm_source=openai)) Confluence supports links to existing pages and pasted URLs. ([support.atlassian.com](https://support.atlassian.com/confluence-cloud/docs/insert-and-manage-links-on-your-pages/?utm_source=openai)) Jira documents copying a work-item link from the key on an open item. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/watch-share-and-comment-on-a-work-item/?utm_source=openai)) Jira board and backlog links can be shared in Confluence. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/share-a-jira-board-in-confluence/?utm_source=openai)) A Confluence link does not grant access to restricted content; access also depends on permissions and restrictions. ([support.atlassian.com](https://support.atlassian.com/confluence-cloud/docs/what-are-confluence-cloud-permissions-and-restrictions/?utm_source=openai))
+
+Verified course plan date: 2026-11-04

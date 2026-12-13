@@ -1,0 +1,20 @@
+Agile Project Management with Jira and Confluence — Lesson 45: Traceability
+Resource: Outcome trace worksheet
+Purpose: Record a navigable outcome-to-result path without treating an unverified claim as evidence.
+
+Charter outcome, copied exactly: ____________________
+Link to charter: ____________________
+Selected Jira work item and link: ____________________
+How this item contributes to the outcome: ____________________
+Relevant acceptance condition, copied exactly: ____________________
+Acceptance observation and link, if supported: ____________________
+If no adequate observation is linked, record: No acceptance observation linked.
+Sprint and board: ____________________
+Link to Sprint Report: ____________________
+Work item's observed report section: ____________________
+If its placement is not confirmed, record: Sprint placement not confirmed.
+Forward check: Can you open each linked record from the trace? ______
+Reverse check: Can you reach the trace from the work item? ______
+Claim check: Does each statement say only what its linked record supports? ______
+
+Verified course plan date: 2026-11-04

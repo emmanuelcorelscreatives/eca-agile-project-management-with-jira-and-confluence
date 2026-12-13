@@ -1,0 +1,49 @@
+Agile Project Management with Jira and Confluence — Lesson 13: Challenge and review: Jira configuration
+Resource: Jira configuration exception check
+Purpose: Record the input, observed behavior, correction rationale, and retest without treating an unperformed check as a pass.
+
+PROJECT OR SPACE: __________
+WORK TYPE AND WORK ITEM KEY: __________
+AGREED PATH: To do → In progress → In review → Done
+AGREED COMPLETION OWNER AND ROLE: __________
+
+NEGATIVE CHECK — BEFORE CORRECTION
+Account role as confirmed in Access: __________
+Starting status: __________
+Action attempted: __________
+Expected result: __________
+Observed menu or message: __________
+Observed final status: __________
+Result: pass / fail / not run
+
+DIAGNOSIS
+Transitions entering Done, including any Any status route: __________
+Restriction on each relevant transition: __________
+Does the tested account have an additional effective role? __________
+
+CORRECTION, IF AUTHORIZED
+Transition or rule changed: __________
+Why this change preserves the agreed path: __________
+Person authorized to make the change: __________
+If no change was made, reason and requested action: __________
+
+RETEST — NEGATIVE
+Member role confirmed: __________
+Starting status and attempted move: __________
+Actual final status or message: __________
+Result: pass / fail / not run
+
+RETEST — ORDINARY WORK
+Member: To do → In progress; actual final status: __________
+Member: In progress → In review; actual final status: __________
+Result: pass / fail / not run
+
+RETEST — AUTHORIZED COMPLETION
+Administrator role confirmed: __________
+In review → Done; actual final status or message: __________
+Result: pass / fail / not run
+
+OPEN ACTION, OWNER, AND DATE FOR RETEST: __________
+Do not record passwords or substitute an inspection of settings for a test performed with the stated account.
+
+Verified course plan date: 2026-11-04

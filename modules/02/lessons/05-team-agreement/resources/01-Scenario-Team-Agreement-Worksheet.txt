@@ -1,0 +1,161 @@
+Agile Project Management with Jira and Confluence — Lesson 5: Team agreement
+Resource: Scenario Team Agreement Worksheet
+Purpose: Specify team roles, decision rights, working rules, escalation steps, and a reusable completion standard.
+
+SCENARIO TEAM AGREEMENT WORKSHEET
+
+PROJECT OR TEAM:
+________________________________________
+
+AGREEMENT PURPOSE
+Complete this sentence:
+This agreement defines how the team ________________________________________.
+
+1. ROLES AND DECISION RIGHTS
+For each role, state an accountability rather than a long list of activities.
+
+Role: ________________________________________
+Accountable for: ________________________________________
+May decide: ________________________________________
+Must consult: ________________________________________
+Current role holder: ________________________________________
+
+Role: ________________________________________
+Accountable for: ________________________________________
+May decide: ________________________________________
+Must consult: ________________________________________
+Current role holder: ________________________________________
+
+Role: ________________________________________
+Accountable for: ________________________________________
+May decide: ________________________________________
+Must consult: ________________________________________
+Current role holder: ________________________________________
+
+Role: ________________________________________
+Accountable for: ________________________________________
+May decide: ________________________________________
+Must consult: ________________________________________
+Current role holder: ________________________________________
+
+Decision-right check:
+[ ] Each important decision type has one accountable role.
+[ ] Priority and scope decisions have an owner.
+[ ] Technical decisions have an owner.
+[ ] Operational or service-risk decisions have an owner.
+[ ] Facilitation is not confused with product or technical authority.
+
+2. COMMUNICATION AND COLLABORATION RULES
+
+Work status, ownership, and blockers are recorded in:
+________________________________________
+Update trigger:
+________________________________________
+Responsible role:
+________________________________________
+
+Durable decisions and standards are recorded in:
+________________________________________
+Recording deadline:
+________________________________________
+Responsible role:
+________________________________________
+
+Rapid coordination happens in:
+________________________________________
+Any lasting decision is transferred to:
+________________________________________
+By when:
+________________________________________
+
+Core collaboration window:
+________________________________________
+Expected response time for routine questions:
+________________________________________
+Meeting rule:
+________________________________________
+Rule for work discovered outside planned conversations:
+________________________________________
+
+3. BLOCKER AND ESCALATION PATH
+
+Trigger for recording a blocker:
+________________________________________
+
+Immediate action:
+________________________________________
+
+Initial owner:
+________________________________________
+
+Time allowed before escalation:
+________________________________________
+
+Escalation facilitator:
+________________________________________
+
+Decision owner for value, priority, or scope:
+________________________________________
+
+Decision owner for technical implementation:
+________________________________________
+
+Decision owner for operational or service risk:
+________________________________________
+
+Where the final decision, rationale, and affected work are recorded:
+________________________________________
+
+4. TEAM-WIDE COMPLETION STANDARD
+Mark each statement that should apply to completed work. Rewrite any statement that is too broad for your team.
+
+[ ] Another team member has reviewed the work.
+[ ] Agreed checks have passed and evidence is available.
+[ ] No known defect prevents safe use.
+[ ] Required security checks are complete.
+[ ] Required privacy checks are complete.
+[ ] Required accessibility checks are complete.
+[ ] User or support documentation is updated when behavior changes.
+[ ] The result can be demonstrated in the agreed review environment.
+[ ] The Jira item reflects the actual result.
+[ ] The Jira item points to supporting evidence.
+
+Additional team-wide condition:
+________________________________________
+
+Additional team-wide condition:
+________________________________________
+
+When an applicable condition is missing, the work is considered:
+________________________________________
+
+5. AGREEMENT OWNERSHIP AND REVIEW
+
+Agreement custodian:
+________________________________________
+
+People who own the agreement collectively:
+________________________________________
+
+First review point:
+________________________________________
+
+Other events that trigger a review:
+[ ] Team membership changes
+[ ] Tools change
+[ ] Operating conditions change
+[ ] A repeated blocker exposes a missing rule
+[ ] The completion standard allows avoidable rework
+[ ] Other: ________________________________________
+
+FINAL QUALITY CHECK
+For every rule, confirm:
+[ ] The behavior is observable.
+[ ] The responsible role is clear.
+[ ] A time-sensitive action has a response period.
+[ ] An unresolved issue has an escalation route.
+[ ] Completion requires evidence rather than confidence or effort.
+[ ] Vague phrases such as “quickly,” “properly,” and “get approval” have been replaced with specific actions.
+[ ] The agreement is short enough to consult during real work.
+
+Verified course plan date: 2026-11-04

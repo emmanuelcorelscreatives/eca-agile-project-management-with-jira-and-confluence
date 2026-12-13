@@ -1,0 +1,24 @@
+Agile Project Management with Jira and Confluence — Lesson 3: Stakeholders
+Resource: Stakeholder decision and communication worksheet
+Purpose: Help students identify decision rights, useful input, information needs, and contact timing in their own scenario.
+
+Project or pilot: ____________________
+
+For each important choice, ask: Who can approve it? Whose input would improve the choice? What does the approver need to know, and by when?
+
+| Stakeholder and role | Decision they own, or input they provide | Information they need | When and how to contact them |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+
+Decision check:
+- Is there one clear owner for each approval?
+- Is advice labeled as input rather than approval?
+- Does a decision request include the proposed choice, likely effects, and a time for an answer?
+- Are people affected by the result included, even if they do not approve it?
+- Have uncertain decision rights been confirmed with the people involved?
+
+Verified course plan date: 2026-11-04

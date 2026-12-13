@@ -1,0 +1,39 @@
+Agile Project Management with Jira and Confluence — Lesson 6: Guided build: Project charter and ways of working
+Resource: stage-brief.txt
+Purpose: Supplied worked-scenario brief for building the charter and operating agreement.
+
+Neighborhood library pickup-ready email pilot
+
+Situation
+At one branch, staff already mark reserved books as ready for pickup in the existing reservation process. Patrons sometimes phone to ask whether a reservation is ready. The proposed pilot requests a pickup-ready email through the library's existing approved email service when staff mark a reserved book ready. The team must establish what the reservation and email services can support before making delivery claims.
+
+Outcome and proposed measures
+Business aim: Fewer pickup-status phone inquiries at the pilot branch, with a timely pickup signal for patrons.
+Proposed target: At least 20% fewer pickup-status phone inquiries during a four-week pilot than in a comparable prior period. No baseline or pilot result is supplied. The branch supervisor will supply call counts and note relevant changes in opening hours or call-recording practice.
+Additional proposed check: Share of eligible email requests accepted by the existing email service. Service acceptance does not prove a patron received or read an email.
+
+Boundaries
+In scope: One branch; use the existing ready-for-pickup event; request email through the existing approved service; help staff identify requests the service did not accept.
+Out of scope: Text messages, payments, changes to the reservation process, and rollout to other branches.
+
+People and authority
+Branch manager: Business sponsor; decides changes to business scope or launch date.
+Service manager: Orders the work and clarifies service needs and acceptance conditions.
+Branch supervisor: Checks the staff handoff at the pilot branch and supplies operational call counts.
+Privacy steward: Reviews the proposed use of patron contact information before real patron data is used in testing or release.
+Delivery lead: Keeps decisions, blockers, owners, and next check-ins visible.
+Delivery team: Builds, checks, and demonstrates small working results.
+
+Communication needs
+Branch manager: Weekly summary of progress toward the aim, risks, and decisions needed.
+Branch supervisor: Prompt notice of operational exceptions and a demonstration every two weeks.
+Privacy steward: Proposed data flow before any use of real patron contact information.
+Service manager and delivery team: Brief daily check on progress and blockers.
+
+Delivery and team agreement
+Use two-week, Scrum-style cycles to demonstrate small working slices, beginning with test data. Hold a review with branch representatives and a team improvement conversation each cycle. The team may adjust the order and detail of work within agreed scope; changes to branch, channel, or business aim go to the branch manager. Record assumptions as assumptions. Record blockers with an owner and next check-in. Complete work only after agreed acceptance conditions are checked, the relevant branch handoff is demonstrated, and evidence is recorded. Complete required privacy review before any real-data release.
+
+Document status
+These are starting choices for the worked exercise, not recorded stakeholder approvals. Identify confirmation owners and leave the charter marked Draft for review until they confirm it.
+
+Verified course plan date: 2026-11-04

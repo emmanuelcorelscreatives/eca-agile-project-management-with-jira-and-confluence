@@ -1,0 +1,30 @@
+Agile Project Management with Jira and Confluence — Lesson 10: Workflow
+Resource: Workflow definition worksheet
+Purpose: Give the student a reusable record of state meanings and transition decisions.
+
+Practice case: appointment-booking service. Work item: let a customer cancel a booking.
+
+States
+• To Do — Recorded; work has not started.
+• In Progress — Work on the item has started; completion has not yet been checked.
+• In Review — A result has been handed over for a check against the item’s agreed behavior.
+• Done — The check passed and the agreed work on this item is complete.
+
+Transitions
+• Start work: To Do → In Progress. Use when work actually begins.
+• Request review: In Progress → In Review. Use when a result is ready to check.
+• Accept: In Review → Done. Use when the check passes.
+• Return for changes: In Review → In Progress. Record what failed, then correct and request review again.
+• Reopen: Done → To Do. Use when evidence shows the original completion decision was wrong; record a genuinely new request as new work.
+
+Test your own case
+1. Where does a newly recorded item enter?
+2. What observable event makes each forward move true?
+3. What happens when a review fails?
+4. What evidence would justify reopening completed work?
+5. Does every state reveal a real difference in the work or a real handoff?
+6. Can a blocker be recorded without inventing another state?
+
+Jira models workflows with statuses and transitions; transitions are directional. ([support.atlassian.com](https://support.atlassian.com/jira-cloud-administration/docs/work-with-issue-workflows?utm_source=openai)) Statuses belong to the To do, In progress, or Done category. ([support.atlassian.com](https://support.atlassian.com/jira-cloud-administration/docs/what-is-a-workflow-status/?utm_source=openai)) A distinct status is most useful when it marks a noteworthy point or handoff. ([support.atlassian.com](https://support.atlassian.com/jira-software-cloud/docs/map-a-workflow-with-your-team/?utm_source=openai)) The diagrams.net editor supports labelled shapes and connectors for this sketch. ([drawio.com](https://www.drawio.com/docs/getting-started/basic-flowchart/?utm_source=openai)) Save the diagram to a chosen storage location so you can use the agreed map later. ([drawio.com](https://www.drawio.com/docs/manual/new-diagram/?utm_source=openai))
+
+Verified course plan date: 2026-11-04

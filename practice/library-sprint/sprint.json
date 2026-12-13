@@ -1,0 +1,24 @@
+{
+  "id": "SIM-S1",
+  "duration_workdays": 10,
+  "unit": "story_points",
+  "point_allowance": 10,
+  "capacity_hours": {
+    "gross": 40,
+    "support": 4,
+    "coordination": 4,
+    "available": 32
+  },
+  "selected": [
+    "LIB-1",
+    "LIB-2",
+    "LIB-3"
+  ],
+  "goal": "Demonstrate pickup email request, rejected-request visibility and staff exception handoff with synthetic data",
+  "goal_requires": [
+    "LIB-1",
+    "LIB-2",
+    "LIB-3"
+  ],
+  "closed": true
+}

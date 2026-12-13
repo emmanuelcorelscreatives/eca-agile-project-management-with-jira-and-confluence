@@ -1,0 +1,42 @@
+Agile Project Management with Jira and Confluence — Lesson 2: Outcome and scope
+Resource: Outcome and scope practice worksheet
+Purpose: Help you turn a project request into an observable business outcome with explicit exclusions.
+
+STARTING REQUEST
+Write the request in its original words:
+
+PROBLEM AND DESIRED CHANGE
+What happens today?
+What should happen less often or more often?
+Who or what process is affected?
+
+BUSINESS OUTCOME
+For [group and process], reduce/increase [observable result] to [target] within [period].
+Is the target stated in the brief or proposed? 
+
+MEASUREMENT
+Count or observation used to check the result:
+Total group being measured:
+Starting rate, if known; otherwise write 'to be measured':
+When the measurement period begins:
+
+INCLUDED
+Name the channel, group, or process this project covers:
+
+EXCLUDED
+1. This project does not:
+2. This project does not:
+3. This project does not:
+
+BOUNDARY CHECK
+Test one plausible new request. Does it fit the stated outcome and inclusion, or does it cross an exclusion?
+
+WORKED EXAMPLE
+Starting request: Improve returns by making requests easier for support to handle.
+Business outcome: Reduce the share of web return requests that need a follow-up to collect an order number or return reason. In the first 30 days after release, no more than 10% of new web return requests should need that follow-up. The 10% target is proposed for this example.
+Measure: New web return requests requiring that follow-up, divided by all new web return requests in the same period.
+Starting rate: To be measured before release.
+Included: Submission of return requests through the existing online store and their arrival with basic details.
+Excluded: Changes to refund eligibility rules or amounts; automated refund approval or payment; redesign of phone or in-store return requests.
+
+Verified course plan date: 2026-11-04

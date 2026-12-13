@@ -1,0 +1,32 @@
+{
+  "case": "LIBRARY-OFFLINE-1",
+  "mode": "fictional-paper-simulation",
+  "charter_status": "Draft for review",
+  "outcome": "Reduce pickup-status phone inquiries at one branch",
+  "target_reduction_percent": 20,
+  "baseline_calls": null,
+  "pilot_calls": null,
+  "configuration": {
+    "project_type": "company-managed Scrum (proposed only)",
+    "board_filter": "LIBRARY-OFFLINE-1 only; all four stories",
+    "statuses": [
+      "To do",
+      "In progress",
+      "In review",
+      "Blocked",
+      "Done"
+    ],
+    "access": "NOT TESTED; local paper records only"
+  },
+  "epic": "LIB-0",
+  "excluded": [
+    "SMS",
+    "payments",
+    "reservation-process changes",
+    "other branches"
+  ],
+  "decision_ids": [
+    "D1",
+    "D2"
+  ]
+}

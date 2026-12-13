@@ -1,0 +1,52 @@
+Agile Project Management with Jira and Confluence — Lesson 6: Guided build: Project charter and ways of working
+Resource: charter-worksheet.txt
+Purpose: Reusable page structure and self-check for the 45-minute independent build.
+
+CHARTER AND WAYS-OF-WORKING WORKSHEET
+
+Page title:
+Status: Draft for review / Confirmed (record who confirmed and when)
+
+Purpose
+What business outcome is sought? Who benefits? What service change is proposed?
+
+Scope and exclusions
+What is in this pilot? State the branch or other boundary. What is explicitly out? Do not replace scope with a list of tool settings.
+
+Measures
+What target is proposed? What will be compared, over what period, and who supplies the observations? What does the measure not prove? Keep targets separate from observed results.
+
+People and decisions
+For each role, record its responsibility. Who decides a business scope or launch-date change? Who clarifies service needs? Who checks operations? Who must review personal-data use?
+
+Communication
+For each audience, record the information needed and when it must arrive.
+
+Delivery approach
+State the working cycle and why it fits this case. What can the team adjust within scope? What requires a sponsor decision?
+
+Ways of working
+State how needs and acceptance conditions are clarified; when the team checks progress; how working results are reviewed; how blockers and assumptions are recorded; and how an urgent scope request reaches its decision owner.
+
+Completion standard
+What observable checks, demonstration, evidence, and required review must be complete? Distinguish a test-data demonstration from permission to use real data.
+
+Decision record
+Decision | Confirmation owner | Status | Date confirmed | Reason or consequence
+Leave the date blank until a decision is actually confirmed.
+
+SELF-CHECK
+[ ] The business aim is clear.
+[ ] Scope and exclusions are explicit.
+[ ] Proposed measures are not described as achieved results.
+[ ] Each material decision has an owner.
+[ ] Stakeholders receive the information they need in time to act.
+[ ] The delivery approach has a case-specific reason.
+[ ] Working rules and the completion standard are observable.
+[ ] Privacy review precedes any real patron data use.
+[ ] A change to branch, channel, or business aim goes to the sponsor.
+[ ] Document status does not imply an approval that has not happened.
+
+Independent practice, approximately 45 minutes: Read the stage brief again; build your own page from this worksheet; compare every section with the brief; run the self-check; revise gaps; leave confirmation status truthful.
+
+Verified course plan date: 2026-11-04

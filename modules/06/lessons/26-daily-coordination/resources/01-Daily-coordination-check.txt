@@ -1,0 +1,12 @@
+Agile Project Management with Jira and Confluence — Lesson 26: Daily coordination
+Resource: Daily coordination check
+Purpose: A brief speaking guide for keeping a daily check focused on the sprint goal and actionable blockers.
+
+Before the check: Have the agreed sprint goal and relevant work available.
+Open: Say the sprint goal aloud. Ask what has moved the goal forward since the last check.
+For each relevant contribution: Ask what needs to happen before the next check and how it helps the goal.
+For each obstacle: Ask what input or action is missing, who will pursue it, and when the team needs to hear back.
+Close: Repeat the goal-relevant progress, unresolved obstacles, follow-up owners, and check-in times. Invite corrections.
+Afterward: Let only the people needed for a detailed discussion continue it separately.
+
+Verified course plan date: 2026-11-04

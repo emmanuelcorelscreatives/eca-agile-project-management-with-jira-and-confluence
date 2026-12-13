@@ -1,0 +1,49 @@
+Agile Project Management with Jira and Confluence — Lesson 6: Guided build: Project charter and ways of working
+Resource: completed-charter.txt
+Purpose: Reference copy of the proposed charter content shown in the demonstration.
+
+Pickup-ready email pilot — charter and ways of working
+Status: Draft for review
+
+Purpose
+Reduce pickup-status phone inquiries at one library branch by sending a pickup-ready email after staff mark a reserved book ready. Patrons get a timely pickup signal without calling; staff spend less time on routine status questions.
+
+Scope and exclusions
+In scope: Use the ready-for-pickup event at the pilot branch; request an email through the existing approved service; help staff identify requests the service did not accept.
+Out of scope: No text messages, payments, new reservation process, or rollout to other branches.
+
+Measures
+Target: At least 20% fewer pickup-status phone inquiries in the four-week, one-branch pilot than in a comparable prior period.
+Check: Branch supervisor supplies call counts and notes changes in opening hours or call-recording practice. Check the share of eligible email requests accepted by the existing email service; acceptance is not proof of reading. These are proposed checks, not observed results.
+
+People and decisions
+Branch manager — sponsor; decides business scope and launch-date changes.
+Service manager — orders work and clarifies service needs.
+Branch supervisor — checks staff handoff and supplies call counts.
+Privacy steward — reviews patron contact-data use before real-data testing.
+Delivery lead — keeps decisions and blockers visible.
+
+Communication
+Branch manager: Weekly summary of progress, risks, and decisions needed.
+Branch supervisor: Operational exceptions as they arise; demonstration every two weeks.
+Privacy steward: Proposed data flow before any real patron data is used.
+Service manager and delivery team: Brief daily progress and blocker check.
+
+Delivery approach
+Use two-week, Scrum-style cycles to deliver and review a small working slice of the pilot. Demonstrate first with test data. Complete branch and privacy checks before a real-data pilot. The team may adjust work order and detail within scope; changes to branch, channel, or business aim go to the branch manager.
+
+Ways of working
+Service manager states user need and acceptance conditions. Team raises questions early and shows working results. Branch supervisor checks staff-facing steps. Privacy steward reviews contact-data path before real-data testing. Delivery lead records each blocker, owner, and next check-in. Record assumptions as assumptions and name who resolves them.
+Daily: Check progress toward the pilot aim, blockers, and blocker owners.
+Every two weeks: Demonstrate working results with the branch team, then discuss one team improvement.
+Urgent scope request: Record the request and effect on the pilot aim; ask the branch manager to decide before adding it to agreed work.
+
+Completion standard
+Agreed acceptance conditions checked; relevant branch handoff demonstrated; evidence recorded where the team can find it. For work using patron contact information, privacy review completed before any real-data release.
+
+Decision record
+Pilot limited to one branch and email — Branch manager — Proposed for confirmation.
+Real patron data requires privacy review before use — Privacy steward — Proposed for confirmation.
+Record confirmation dates and reasons only when decisions are actually made.
+
+Verified course plan date: 2026-11-04

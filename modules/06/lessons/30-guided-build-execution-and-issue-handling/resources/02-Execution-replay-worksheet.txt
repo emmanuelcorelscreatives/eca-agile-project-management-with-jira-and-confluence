@@ -1,0 +1,19 @@
+Agile Project Management with Jira and Confluence — Lesson 30: Guided build: Execution and issue handling
+Resource: Execution replay worksheet
+Purpose: Supports a 50-minute independent replay and checks that each simulated interruption has a traceable response.
+
+Allow about 50 minutes. Use your existing training project, or repeat the event pack in a separate training sprint.
+
+For each card, fill in: card number; affected work item; observed or requested event; board change, if any; comment or evidence recorded; decision owner, if a decision was required; next action; remaining effect on the sprint goal.
+
+1. Before replay: write the sprint goal, the draft-exclusion acceptance condition, and the starting sprint membership.
+2. After cards 1 and 2: identify which published-search observation is supplied and which acceptance checks remain open.
+3. After card 3: verify that the access obstacle, follow-up, owner, and visible flag agree. Do not close the obstacle without a resolving event.
+4. After card 4: compare the requested draft visibility with the draft-exclusion acceptance condition. Record the decision and confirm the active sprint contains no work that silently reverses it.
+5. After card 5: verify the bug has the supplied observation and expected result, severity recorded separately from Jira Priority, an assignee, and a relationship to the filter item. Verify the feedback item has a deferral reason before moving it to the backlog.
+6. After card 6: check the evidence on Search published articles before marking it Done. Leave draft-exclusion work and the bug unfinished.
+7. Final read-through: compare the event-card order with the comments; inspect Jira Activity for the order in which you made changes. State whether the goal is achieved, at risk, or not achieved, and point to the work-item evidence supporting your assessment.
+
+Self-check question: Could a teammate tell why the urgent request was rejected, why a bug entered the sprint, and why feedback work left it without asking you? If not, improve the relevant work-item records.
+
+Verified course plan date: 2026-11-04

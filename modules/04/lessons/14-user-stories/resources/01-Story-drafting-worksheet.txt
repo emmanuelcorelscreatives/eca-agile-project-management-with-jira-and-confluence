@@ -1,0 +1,15 @@
+Agile Project Management with Jira and Confluence — Lesson 14: User stories
+Resource: Story drafting worksheet
+Purpose: Help draft value-focused stories while keeping supplied technical boundaries and open questions visible.
+
+Practice request: Residents need to reserve places in community workshops without calling during office hours. Coordinators need to know who is coming so they can prepare materials. The existing booking service holds registration records and must remain the source of registration data.
+
+For each distinct person's need, draft one item:
+Title: [short outcome someone can recognize in Jira]
+Story: As a [person], I want to [accomplish a goal] so that [benefit].
+Constraint: [technical boundary stated in the request or an existing team agreement]
+Question: [technical detail that still needs confirmation]
+
+Read-back check: Does the first sentence name a person, a goal, and a benefit? Is the constraint separate from the goal? Have you written uncertain technical details as questions rather than facts? Does each story describe one person's outcome?
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,17 @@
+Agile Project Management with Jira and Confluence — Lesson 36: Guided build: Confluence and stakeholder reporting
+Resource: Stakeholder update and decision log build sheet
+Purpose: Guide independent construction and verification of the linked pages.
+
+DECISION LOG PAGE
+Place it in the project's decisions or reporting area. Record the question, context and options, decision owner, when the answer is needed, current state, recorded outcome and rationale, and links to accessible evidence. Mark an unanswered question Pending. Publish the page.
+
+STAKEHOLDER UPDATE PAGE
+State the audience and reporting point. Repeat the sprint goal. Describe only outcomes supported by the work-item and acceptance records. Name remaining work and its practical effect. Make the decision request specific and link it to the published decision log. State the next check without inventing a commitment. Publish the page.
+
+CONNECT AND CHECK
+Link back from the decision log to the update, and publish that edit. Open both links from the published pages. Compare every status sentence with its underlying record. Check the audience's access to both pages, their parent area, the relevant Jira items, and any linked evidence. A page link alone does not grant access to its destination.
+
+INDEPENDENT PRACTICE — ABOUT 50 MINUTES
+Spend about 10 minutes gathering the brief and sprint records, 10 minutes on the decision log, 15 minutes on the update, and 15 minutes checking claims, links, published views, and access. Keep the pages and the practice snapshot or actual evidence references together for review.
+
+Verified course plan date: 2026-11-04

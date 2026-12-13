@@ -1,0 +1,43 @@
+Agile Project Management with Jira and Confluence — Lesson 24: Guided build: Estimation and sprint planning
+Resource: Independent sprint-planning practice
+Purpose: A fifty-minute, self-contained practice brief and check sheet for building another simulated, capacity-fit sprint plan.
+
+PRACTICE BRIEF — VISITOR BADGE REQUESTS
+This is a simulation. Staff currently email visitor badge details to reception. The proposed outcome is that a staff member can submit a visitor badge request and reception can find a complete request to prepare a badge. Use an empty future sprint in a training Scrum space, or complete the worksheet without changing a shared project. Do not start a live sprint.
+
+Planning period: five working days. Two people can each spend five hours per day on project work. Allow six hours for support requests, four hours for planning and coordination, and six hours protected for uncertainty. Calculate hours available for planned items before selecting work.
+
+Candidate backlog items and independent hour forecasts:
+1. Submit visitor badge request — 10h. A staff member records visitor name, visit date, host, and contact details.
+2. Show requests to reception — 12h. Reception can find submitted requests and see the details needed to prepare a badge. Needs saved request data.
+3. Reject requests missing required details — 8h. Incomplete requests cannot be submitted as usable requests. Needs the request fields.
+4. Send visit-day reminders — 9h. Sends a reminder before a visit; not required to submit or find a request.
+5. Export a monthly visitor list — 11h. Supports later administration; not required for the immediate handoff.
+
+Planning condition: A reception-level test account must be available before the reception view can be verified. Record the access check with the reception role as owner; do not mark access confirmed without checking it.
+
+TIME BOX — 50 MINUTES
+Minutes 0–8: Read the brief. Write one observable sprint goal in your own words. Identify which candidate items directly support it.
+Minutes 8–18: Calculate gross project hours, subtract support and coordination, then subtract the protected allowance. Write the resulting item capacity. Keep hours separate from any relative sizes used by your training backlog.
+Minutes 18–30: Select goal-supporting items. Add their hour forecasts. Compare planned hours with item capacity, and write how many hours remain unallocated. State which candidates remain in the backlog and why.
+Minutes 30–42: Create or use an empty future sprint in the training backlog. Enter the goal, place only your selected items in it, and write a planning note with the capacity calculation, item list, sequencing dependency, access risk, and owner. Keep the records clearly marked as simulated. Do not start the sprint.
+Minutes 42–50: Compare the planning note with the sprint contents and the estimates on the work items. Correct any mismatch before stopping.
+
+MY PLAN
+Sprint goal: ______________________________________________
+Gross project hours: ______
+Support and coordination hours: ______
+Protected uncertainty hours: ______
+Hours available for planned items: ______
+Selected items and independent hour forecasts: _______________
+Total planned hours: ______
+Unallocated hours: ______
+Items remaining in the backlog, and why: _____________________
+What must be ready before dependent work can be verified: _____
+Access check and responsible role: ___________________________
+Where the simulated plan is recorded: ________________________
+
+SELF-CHECK
+The arithmetic uses hours on both sides of the comparison. The selected items support the written outcome. The sum of selected forecasts does not exceed item capacity. Excluded items remain visible in the backlog. The dependency and access check are recorded without claiming they have been resolved. The Jira sprint and planning note describe the same selection. The sprint has not been started as a live commitment.
+
+Verified course plan date: 2026-11-04

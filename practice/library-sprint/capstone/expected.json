@@ -1,0 +1,23 @@
+{
+  "scope": "LOCAL_PAPER_CAPSTONE_ONLY",
+  "traces": [
+    {
+      "id": "T-LIB-1",
+      "item": "LIB-1",
+      "observation": "supplied-fictional-pass",
+      "state": "Done",
+      "review": "accepted",
+      "live_report_section": "Sprint placement not confirmed."
+    },
+    {
+      "id": "T-LIB-3",
+      "item": "LIB-3",
+      "observation": "No acceptance observation linked.",
+      "state": "Blocked",
+      "review": "incomplete",
+      "live_report_section": "Sprint placement not confirmed."
+    }
+  ],
+  "live_permissions_tested": false,
+  "independent_handover_tested": false
+}

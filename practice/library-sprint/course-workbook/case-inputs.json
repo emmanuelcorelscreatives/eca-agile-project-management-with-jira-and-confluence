@@ -1,0 +1,144 @@
+{
+  "provenance": "Structured fictional teaching inputs derived from saved lesson narrations/resources; not execution receipts",
+  "capacity": {
+    "unit": "person_days",
+    "members": [
+      [
+        10,
+        2,
+        1
+      ],
+      [
+        10,
+        0,
+        2
+      ],
+      [
+        10,
+        1,
+        1
+      ],
+      [
+        10,
+        3,
+        1
+      ],
+      [
+        10,
+        0,
+        1
+      ]
+    ],
+    "diego_support_changed": 5
+  },
+  "badges": {
+    "unit": "hours",
+    "people": 2,
+    "days": 5,
+    "hours_per_day": 5,
+    "support": 6,
+    "coordination": 4,
+    "protected": 6,
+    "item_hours": [
+      10,
+      12,
+      8,
+      9,
+      11
+    ],
+    "selected": [
+      0,
+      1,
+      2
+    ],
+    "reception_access": "not confirmed"
+  },
+  "replan": {
+    "unit": "points",
+    "estimates": [
+      5,
+      3,
+      3,
+      5
+    ],
+    "revised_allowance": 11,
+    "remove_email_index": 3,
+    "blocked_confirmation_index": 2,
+    "replacement_tests": 3
+  },
+  "burndown": {
+    "unit": "item_count",
+    "start": 6,
+    "added": 2,
+    "done": 7,
+    "wednesday_start": 4,
+    "wednesday_added": 2,
+    "wednesday_done": 1
+  },
+  "review": {
+    "goal_requires": [
+      "SR-21"
+    ],
+    "items": [
+      {
+        "id": "SR-21",
+        "state": "Done",
+        "accepted": true
+      },
+      {
+        "id": "SR-22",
+        "state": "Done",
+        "accepted": false,
+        "gap": "required email reference missing"
+      },
+      {
+        "id": "SR-23",
+        "state": "not confirmed",
+        "accepted": false,
+        "gap": "routing check not passed",
+        "report_placement": "Incomplete"
+      }
+    ]
+  },
+  "goal22": {
+    "case": "equipment requests",
+    "candidate_goal": "Enable employees to submit a complete equipment request and receive a confirmation that the request was recorded",
+    "excluded_claim": "fulfillment, spend export and dashboard colors"
+  },
+  "retro40": {
+    "case": "Customer Portal",
+    "items": [
+      "CP-24",
+      "CP-31"
+    ],
+    "observed_missing_setup_blocks": 2,
+    "hypothesis": "pre-start check omits external test-setup owner/access confirmation",
+    "owner": "Scrum Master role in fiction",
+    "duration": "one cycle",
+    "leading_target_percent": 100,
+    "outcome_target_blocks": 0,
+    "actual_result": null
+  },
+  "roles13": {
+    "case": "separate training Task transition model, NOT library or Jira",
+    "ordinary_roles": [
+      "Member",
+      "Administrator"
+    ],
+    "completion_roles": [
+      "Administrator"
+    ],
+    "any_status_done": false
+  },
+  "roles13_bad": {
+    "case": "separate training Task transition model, NOT library or Jira",
+    "ordinary_roles": [
+      "Member",
+      "Administrator"
+    ],
+    "completion_roles": [
+      "Administrator"
+    ],
+    "any_status_done": true
+  }
+}

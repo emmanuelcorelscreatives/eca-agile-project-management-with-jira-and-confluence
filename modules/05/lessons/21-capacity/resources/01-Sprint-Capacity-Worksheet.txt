@@ -1,0 +1,111 @@
+Agile Project Management with Jira and Confluence — Lesson 21: Capacity
+Resource: Sprint Capacity Worksheet
+Purpose: Calculate a team planning limit from scheduled availability, known time off, and expected support work, then test how an input change affects that limit.
+
+SPRINT CAPACITY WORKSHEET
+
+Use one consistent unit throughout the worksheet. This example uses person-days.
+
+Core calculation:
+Net capacity = Scheduled days - Time off - Expected support work
+
+Spreadsheet layout:
+
+| Cell | Value or formula |
+|---|---|
+| A1 | Team member |
+| B1 | Scheduled days |
+| C1 | Time off |
+| D1 | Support work |
+| E1 | Net capacity |
+| A2 | Amara |
+| B2 | 10 |
+| C2 | 2 |
+| D2 | 1 |
+| E2 | =B2-C2-D2 |
+| A3 | Ben |
+| B3 | 10 |
+| C3 | 0 |
+| D3 | 2 |
+| E3 | =B3-C3-D3 |
+| A4 | Chen |
+| B4 | 10 |
+| C4 | 1 |
+| D4 | 1 |
+| E4 | =B4-C4-D4 |
+| A5 | Diego |
+| B5 | 10 |
+| C5 | 3 |
+| D5 | 1 |
+| E5 | =B5-C5-D5 |
+| A6 | Priya |
+| B6 | 10 |
+| C6 | 0 |
+| D6 | 1 |
+| E6 | =B6-C6-D6 |
+| A7 | Total |
+| B7 | =SUM(B2:B6) |
+| C7 | =SUM(C2:C6) |
+| D7 | =SUM(D2:D6) |
+| E7 | =SUM(E2:E6) |
+
+Summary:
+
+| Cell | Value or formula |
+|---|---|
+| G2 | Baseline team days |
+| H2 | =B7 |
+| G3 | Planning capacity |
+| H3 | =E7 |
+| G4 | Capacity ratio |
+| H4 | =H3/H2 |
+
+Original result:
+- Baseline team days: 50
+- Time off: 6 person-days
+- Expected support work: 6 person-days
+- Planning capacity: 38 person-days
+- Capacity ratio: 76%
+
+Change test:
+Change Diego's support work in D5 from 1 to 5.
+
+Revised result:
+- Baseline team days: 50
+- Time off: 6 person-days
+- Expected support work: 10 person-days
+- Planning capacity: 34 person-days
+- Capacity ratio: 68%
+
+Validation checks:
+1. No individual net-capacity value is negative.
+2. Total net capacity does not exceed total scheduled days.
+3. Every time-off and support deduction has a stated reason.
+4. Normal part-time or cross-team allocation is reflected in scheduled days.
+5. The same obligation has not been deducted in more than one column.
+6. Capacity remains separate from relative estimates such as story points.
+
+Reusable blank table:
+
+| Team member | Scheduled days | Time off | Support work | Net capacity |
+|---|---:|---:|---:|---:|
+|  |  |  |  | Scheduled - Time off - Support |
+|  |  |  |  | Scheduled - Time off - Support |
+|  |  |  |  | Scheduled - Time off - Support |
+|  |  |  |  | Scheduled - Time off - Support |
+|  |  |  |  | Scheduled - Time off - Support |
+| Total |  |  |  |  |
+
+Capacity assumption record:
+- Sprint dates:
+- Unit used:
+- Baseline team days:
+- Known time off:
+- Expected support work:
+- Net planning capacity:
+- Capacity ratio:
+- Assumptions included in scheduled days:
+- Reason for the latest revision:
+- Date revised:
+
+Verified course plan date: 2026-11-04

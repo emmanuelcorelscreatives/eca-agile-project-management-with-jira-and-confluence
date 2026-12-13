@@ -1,0 +1,18 @@
+Agile Project Management with Jira and Confluence — Lesson 32: Knowledge structure
+Resource: Confluence knowledge-space worksheet
+Purpose: Plan page placement and ownership before creating pages in the authorized space.
+
+Space: ____________________
+Access check: Who can view? ____________________ Who can add or edit content? ____________________ Who confirmed access? ____________________
+
+Start here — purpose: point teammates to the three knowledge sections. Maintainer: ____________________
+  Decisions — decision owner: ____________________; page maintainer: ____________________
+    Decision-page fields: Status; Question; Proposed choice or agreed outcome; Reason; Decision owner; Approval or decision date.
+  Requirements — content owner: ____________________; page maintainer: ____________________
+    Requirement-page fields: Need; Boundaries; Open questions; Content owner.
+  Guides — maintainer: ____________________
+    Guide-page fields: When to use; Steps; Exception or handoff route; Maintainer.
+
+Check after publishing: Each page appears beneath the intended parent. Proposed decisions remain marked proposed. Open questions remain marked open. Each page has someone responsible for its content or upkeep.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "E1",
+    "item": "LIB-1",
+    "criterion": "LIB-1-AC1",
+    "result": "pass",
+    "kind": "fictional supplied observation",
+    "note": "One request was recorded for the eligible synthetic event.",
+    "day": 2
+  },
+  {
+    "id": "E2",
+    "item": "LIB-1",
+    "criterion": "LIB-1-AC2",
+    "result": "pass",
+    "kind": "fictional supplied observation",
+    "note": "The rejected request was recorded as rejected; no receipt or reading was observed.",
+    "day": 2
+  },
+  {
+    "id": "E3",
+    "item": "LIB-2",
+    "criterion": "LIB-2-AC1",
+    "result": "pass",
+    "kind": "fictional supplied observation",
+    "note": "The simulated staff view showed the rejected request and the reason \u201ctest rejection\u201d.",
+    "day": 4
+  },
+  {
+    "id": "E4",
+    "item": "LIB-2",
+    "criterion": "LIB-2-AC2",
+    "result": "pass",
+    "kind": "fictional supplied observation",
+    "note": "The simulated staff reviewer distinguished \u201caccepted by service\u201d from \u201cdelivered\u201d; no delivery signal was supplied.",
+    "day": 4
+  }
+]

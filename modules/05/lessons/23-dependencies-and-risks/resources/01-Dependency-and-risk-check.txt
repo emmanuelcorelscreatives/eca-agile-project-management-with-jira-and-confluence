@@ -1,0 +1,21 @@
+Agile Project Management with Jira and Confluence — Lesson 23: Dependencies and risks
+Resource: Dependency and risk check
+Purpose: Help you make one proposed backlog item ready for a commitment discussion without confusing a known blocker with a possible risk.
+
+Proposed outcome and affected work item: ____________________
+Required outside input or decision: ____________________
+Why the outcome depends on it: ____________________
+Input owner and contact: ____________________
+Team member responsible for follow-up: ____________________
+Condition today: received and usable / promised but not yet needed / required and presently missing
+Check point before commitment: ____________________
+If presently missing, what required step is blocked? ____________________
+Possible future problem, stated as a possibility: ____________________
+Sign that would reveal the problem: ____________________
+Person who will check: ____________________
+Practical response if it occurs: ____________________
+Decision to raise if the response cannot protect the proposed outcome: ____________________
+Jira work-item link, if available: ____________________
+Final check: Can a teammate tell what is needed, who acts next, when they will check, and what cannot honestly be claimed yet? ____________________
+
+Verified course plan date: 2026-11-04

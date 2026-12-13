@@ -1,0 +1,34 @@
+Agile Project Management with Jira and Confluence — Lesson 37: Challenge and review: Confluence and stakeholder reporting
+Resource: Stakeholder status correction practice
+Purpose: Provide a prepared practice case, space to draft a correction, and a check against the supplied records.
+
+PREPARED TRAINING CASE — use these records for practice, or substitute records you can open in your own project.
+
+Stakeholder update, before correction:
+“The request form is complete and ready to release. Release approval is confirmed.”
+Linked work item: DEMO-42. Linked decision: Request form release.
+
+Jira work item DEMO-42 — Support request form
+Current status: In Progress.
+Activity > History: To Do → In Progress; no later Done transition in this practice record.
+Recorded check: Expected: a confirmation message appears after submission. Observed: a test request was created, but the confirmation message did not appear.
+
+Confluence decision log — Request form release
+State: Pending.
+Decision needed: Support lead to approve retention wording.
+
+YOUR PASS
+1. Work claim that needs correction: ____________________
+   Record used to check it: ____________________
+2. Approval claim that needs correction: ____________________
+   Record used to check it: ____________________
+3. Replacement work sentence, including expected and observed test results: ____________________
+4. Replacement decision sentence and decision needed: ____________________
+5. Links a permitted reader should be able to open: ____________________
+6. If the decision page is inaccessible, what can you say without guessing? ____________________
+7. After publishing, confirm the old claims are gone and the new wording matches both records: ____________________
+
+CHECK YOUR DRAFT
+A defensible correction reads: “The request form is in progress. In the recorded test, submission created a request, but the expected confirmation message did not appear. Release approval is pending the support lead’s approval of the retention wording. Decision needed: support lead to approve the wording. The team will repeat the confirmation check after the issue is addressed.” Keep DEMO-42 and Request form release linked to their corresponding claims. If you cannot access the decision entry, replace the approval sentence with “Release approval has not been verified; confirmation is needed from someone who can view the Request form release decision.”
+
+Verified course plan date: 2026-11-04

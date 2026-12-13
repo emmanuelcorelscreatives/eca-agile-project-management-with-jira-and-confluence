@@ -1,0 +1,33 @@
+Agile Project Management with Jira and Confluence — Lesson 19: Challenge and review: Backlog and acceptance
+Resource: Appointment reminder change and review exercise
+Purpose: Provide the exact scenario input, decision, and written-review checks used in the demonstration.
+
+STARTING STORY
+Title: Email booking confirmation
+Outcome: As a customer, I want an email confirmation after I book an appointment so I can check its details.
+Acceptance condition: When a new booking succeeds with a valid email address, one confirmation email containing the appointment date, start time, and location is queued.
+
+STAKEHOLDER-CHANGE CARD
+“We need appointment reminders as well, including if someone moves their appointment. Email or text is fine; just send it in good time.”
+
+DRAFT TO REVIEW
+“Send confirmations and reminders in good time by email or text, including rescheduled appointments.”
+Expected written-review result: One discussable outcome with observable acceptance.
+Observed in the draft: Booking confirmation and pre-appointment reminders share one story; timing is untestable; the channel is undecided; reschedule behavior is unspecified. This is an observation about the draft text, not a software test result.
+
+SCENARIO DECISION RESPONSE
+“For this training release, use email. Schedule a reminder for 24 hours before the appointment’s current start time in the appointment’s local time. If a booking or reschedule happens with less than 24 hours remaining, don’t schedule a reminder. When an appointment moves, cancel any unsent reminder for its old time.”
+
+REPAIR
+1. Keep Email booking confirmation limited to the original outcome and acceptance condition.
+2. Create Email reminder for new bookings. If a successful booking is made more than 24 hours before the start, schedule one email reminder for 24 hours before the start in the appointment’s local time. At that time, queue an email with the current date, start time, and location. If the booking is made with less than 24 hours remaining, schedule no reminder.
+3. Create Adjust reminder after reschedule. If a reschedule leaves more than 24 hours before the new start, cancel any unsent old reminder and schedule one for 24 hours before the new start in the appointment’s local time. At that time, queue an email with the new date, start time, and location. If less than 24 hours remain, cancel any unsent old reminder and schedule no new reminder. Do not treat an already queued email as an unsent reminder.
+4. On the original story, retain the change request, the scenario decision, and a comment explaining the three-story split. Review copied descriptions after using Jira’s split action.
+
+ACCURACY NOTE — UNRESOLVED BOUNDARIES
+The supplied decision and repair do not say what happens at exactly 24 hours. Treat that point as a decision required, not implicitly included or excluded. “24 hours before” also needs clarification around daylight-saving changes: fixed elapsed hours versus the previous local calendar day. Until those decisions are recorded, the timing acceptance is incomplete. See the adjacent lesson practice guide for a boundary matrix and explicitly scoped offline checks. The checks do not authorize a new policy.
+
+FINAL WRITTEN-REVIEW CHECK
+For each story, identify its single outcome, triggering event, timing boundary where relevant, and observable scheduled or queued result. Check that no reminder story still carries confirmation acceptance and that neither “in good time” nor an undecided channel remains. A passing written review does not assert that working software has passed a test.
+
+Verified course plan date: 2026-11-04

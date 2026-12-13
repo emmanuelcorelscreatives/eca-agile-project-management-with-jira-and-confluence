@@ -1,0 +1,54 @@
+Agile Project Management with Jira and Confluence — Lesson 48: Guided build: Capstone operating guide
+Resource: Operating guide and evidence-index worksheet
+Purpose: A paste-ready structure for assembling the handover without inventing missing records.
+
+START HERE — OPERATING GUIDE
+Package: Configured training project and one SIMULATED sprint.
+Jira project: [paste actual project link]
+Board or backlog: [paste actual share link]
+Confluence space: [paste actual space link]
+Route: Read the charter and agreement → open the board → inspect the sprint evidence → use the recovery instructions for a mismatch.
+
+WORKING PROJECT AND RULES
+Charter and outcome: [existing page link]
+Working agreement: [existing page link]
+Intake and defect triage: [existing instructions link]
+
+EVIDENCE INDEX
+01 — Outcome, stakeholders, approach, charter, agreement: [links or Missing — owner — next action]
+02 — Jira configuration and representative work: [links or open action]
+03 — Backlog, priority, acceptance conditions: [links or open action]
+04 — SIMULATED sprint goal, capacity, plan: [links or open action]
+05 — Execution and issue handling: [links or open action]
+06 — Decision log and stakeholder update: [links or open action]
+07 — Review, feedback, retrospective, next-cycle disposition: [links or open action]
+08 — This guide and handover check: [links]
+
+ONE EVIDENCE TRACE
+Charter outcome: [exact existing wording and link]
+Supporting Jira item: [actual item link]
+Acceptance conditions: [actual item or record link]
+Observed sprint evidence: [actual evidence link]
+Sprint review decision: [actual decision and link; distinguish work-item state from acceptance]
+
+DECISIONS
+Material decision and rationale: [decision-log entry link]
+Pending decision, if any: [question — decision maker or role — next action]
+
+ROUTINE ROUTE
+Open board → choose item → read acceptance conditions and context → record observed work under the agreement → link evidence → follow the documented review path. For new requests or defects, use [existing intake/triage link].
+
+RECOVERY AND REVISION
+Wrong link: locate the matching source item, replace the link, reopen it, and record the correction at [location].
+Access denied: ask [authorized owner or administrator] to inspect access; do not duplicate restricted material.
+Status/evidence conflict: preserve the source evidence, record the discrepancy at [location], and send it to [reviewing role].
+
+HANDOVER NOTES
+Routine starting point: [link]
+Decision log: [link]
+Guide maintainer: [role or assigned person]
+Correction route: [record and reviewer]
+Known limits and open actions: [only actual item — owner — next action]
+Handover check: [actual date; destinations personally opened; checks not yet performed].
+
+Verified course plan date: 2026-11-04

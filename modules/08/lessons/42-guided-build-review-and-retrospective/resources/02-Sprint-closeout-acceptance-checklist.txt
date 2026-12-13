@@ -1,0 +1,50 @@
+Agile Project Management with Jira and Confluence — Lesson 42: Guided build: Review and retrospective
+Resource: Sprint closeout acceptance checklist
+Purpose: Provides a reusable final check before publishing a sprint review and retrospective record.
+
+SPRINT CLOSEOUT ACCEPTANCE CHECKLIST
+
+SPRINT SUMMARY
+[ ] The sprint name and end date are recorded.
+[ ] The original sprint goal is stated without rewriting it to match the result.
+[ ] The result says whether the goal was met, partially met, or not met.
+[ ] The source used for the sprint work inventory is identified.
+
+REVIEW RECORD
+[ ] Every sprint item is represented or the included item set is explicitly defined.
+[ ] Accepted work has a recorded acceptance decision.
+[ ] Accepted work points to supporting evidence.
+[ ] A completed Jira status is not used as the only proof of acceptance.
+[ ] Incomplete work is not presented as delivered value.
+[ ] Every incomplete item has a transparent disposition.
+[ ] The disposition preserves its owner and check date when those were assigned.
+
+FEEDBACK
+[ ] Every stakeholder response has a disposition.
+[ ] Actionable feedback has a linked Jira follow-up.
+[ ] Confirmed requirements point to existing evidence when no new work is required.
+[ ] Future ideas are not presented as sprint commitments.
+[ ] Duplicate work items have not been created for feedback already covered by an existing item.
+
+RETROSPECTIVE
+[ ] Observations are separated from interpretations.
+[ ] The observations can be traced to sprint evidence or recorded events.
+[ ] The process-cause statement is identified as a hypothesis.
+[ ] The hypothesis describes a process condition the team can influence.
+
+IMPROVEMENT EXPERIMENT
+[ ] The experiment changes one specific behavior or process condition.
+[ ] One accountable owner is named.
+[ ] The start point and duration are stated.
+[ ] The measurable check describes what will be counted or observed.
+[ ] A target or success condition is stated.
+[ ] The team knows when the result will be reviewed.
+
+TRACEABILITY AND PUBLICATION
+[ ] Jira items are linked from the closeout record.
+[ ] The closeout summarizes evidence instead of duplicating every detail.
+[ ] Links open the intended Jira items.
+[ ] The published page has a searchable sprint-specific title.
+[ ] Corrections will update the published record instead of creating a competing closeout page.
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,24 @@
+Agile Project Management with Jira and Confluence — Lesson 31: Challenge and review: Execution and issue handling
+Resource: sprint-interruption.txt
+Purpose: Provide the complete training event card and a reusable check for repairing a goal-affecting sprint record.
+
+TRAINING EVENT CARD
+Simulation day 7, 14:20
+Sprint goal: Customers can reschedule an appointment and receive a confirmation without calling support.
+Goal-supporting item: RES-24 — Send confirmation after rescheduling.
+Starting board state: RES-24 is Done.
+Expected check: The new appointment time is saved and a confirmation is delivered.
+Observed check: The new appointment time is saved, but the confirmation is not delivered.
+Operations request: Pause sending confirmations.
+Decision: The product owner approved the pause pending a repeat check.
+Missing from the starting Jira record: The interruption, the observed result, the approval, and their effect on the sprint goal.
+
+REPAIR CHECK
+1. Confirm the item key, its acceptance conditions, and its connection to the sprint goal.
+2. Compare the expected result with the observed result without turning one check into a broader claim.
+3. Record the event time, request, approver, decision, goal effect, and next check in a comment. Keep the comment's actual posting time distinct from the event time.
+4. Use a permitted workflow transition to make the item status reflect its incomplete acceptance conditions. Do not remove completed partial work from the account.
+5. Confirm that the comment and status transition appear in Activity and that the item remains visible in the active sprint.
+6. Do not claim that the goal is achieved or that the repeat check passed before the result is recorded.
+
+Verified course plan date: 2026-11-04

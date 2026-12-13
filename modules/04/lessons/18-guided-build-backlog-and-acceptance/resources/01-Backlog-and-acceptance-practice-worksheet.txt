@@ -1,0 +1,30 @@
+Agile Project Management with Jira and Confluence — Lesson 18: Guided build: Backlog and acceptance
+Resource: Backlog and acceptance practice worksheet
+Purpose: A reusable record for the fifty-minute independent build and review.
+
+Scenario outcome: ____________________
+People who receive value: ____________________
+Explicit exclusions: ____________________
+Existing project and epic, if applicable: ____________________
+
+For each item, record:
+Title: ____________________
+Work type: ____________________
+User value: As a __________, I want __________, so that __________.
+Inputs and constraints: ____________________
+Acceptance check 1 — Given __________, when __________, then __________.
+Acceptance check 2 — Given __________, when __________, then __________.
+Failure or boundary check: ____________________
+Parent epic: ____________________
+
+Backlog order:
+1. __________  Reason: __________
+2. __________  Reason: __________
+3. __________  Reason: __________
+4. __________  Reason: __________
+
+Review two items: Does the title match the value? Can someone observe each acceptance result? Are exclusions visible? Does the higher-ranked item have a reason to come first? Are the reviewed items still in Backlog?
+
+Practice time: 10 minutes for outcome and exclusions; 25 minutes to create or revise items; 10 minutes to rank and explain the order; 5 minutes to review two items.
+
+Verified course plan date: 2026-11-04

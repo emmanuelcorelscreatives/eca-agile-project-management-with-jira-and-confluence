@@ -1,0 +1,79 @@
+Agile Project Management with Jira and Confluence — Lesson 34: Status reporting
+Resource: Stakeholder status update worksheet
+Purpose: Provide a reusable structure and completed example for drafting evidence-based stakeholder updates.
+
+STAKEHOLDER STATUS UPDATE WORKSHEET
+
+TITLE
+[Project or sprint name] — [report date]
+
+REPORTING SNAPSHOT
+As of: [date, time, and time zone]
+Audience: [stakeholders who need this update]
+Overall status: [ON TRACK / AT RISK / BLOCKED]
+Status reason: [one sentence explaining the status]
+
+EXECUTIVE SUMMARY
+Observed: [State an outcome that is true now and can be supported by evidence.]
+Forecast: [State an expected result, date, and any condition or dependency.]
+Decision: [State the decision required, owner, and deadline.]
+
+OBSERVED OUTCOMES
+Outcome | Evidence | Observed on
+[Result that is true now] | [Jira work item and acceptance evidence] | [Date]
+[Result that is true now] | [Jira work item and acceptance evidence] | [Date]
+
+FORECAST
+[Expected result] is forecast for [date] if [condition or dependency].
+
+RISKS AND RESPONSES
+Risk | Effect | Owner | Response | Trigger
+[Uncertain event or condition] | [Consequence if it occurs] | [Named owner] | [Planned response] | [Date or observable trigger]
+
+DECISIONS NEEDED
+Decision | Decision owner | Recommendation | Needed by | Effect of delay
+[Specific choice or approval] | [Named decision maker] | [Recommended option and reason] | [Date, time, and time zone] | [Consequence if no decision is made]
+
+FINAL CHECK
+1. Is the reporting date and time visible?
+2. Do observed outcomes describe results rather than activity?
+3. Can each observed outcome be traced to evidence?
+4. Are unfinished items kept out of the observed-outcomes section?
+5. Does every forecast include a condition when one exists?
+6. Does each risk identify an effect, owner, response, and trigger?
+7. Does every decision request state the choice, owner, recommendation, deadline, and effect of delay?
+8. Have vague statements such as “making good progress” been removed?
+9. Can a stakeholder understand the update in about two minutes?
+
+COMPLETED EXAMPLE
+
+TITLE
+Customer Portal Sprint Update — November 4, 2026
+
+REPORTING SNAPSHOT
+As of: November 4, 2026, 3:00 PM Eastern Time
+Audience: Product sponsor and operational stakeholders
+Overall status: AT RISK
+Status reason: The core reset flow is complete; the branded email release depends on approval.
+
+EXECUTIVE SUMMARY
+Observed: Customers can submit a password-reset request and receive an on-screen confirmation; CP-31 met its acceptance conditions.
+Forecast: The confirmation email is forecast for November 6, 2026, if final review closes by November 5.
+Decision: The product sponsor must choose whether to release the standard email or wait for the branded version by 12:00 PM Eastern Time on November 5.
+
+OBSERVED OUTCOMES
+Outcome | Evidence | Observed on
+Customers can submit a password-reset request and receive an on-screen confirmation. | CP-31; Acceptance Evidence — Password Reset | November 4, 2026
+
+FORECAST
+The confirmation email is forecast for November 6, 2026, if final review closes by November 5.
+
+RISKS AND RESPONSES
+Risk | Effect | Owner | Response | Trigger
+Brand approval remains pending. | The branded email may miss the November 6 release. | Priya Nair | Prepare the standard template and request an approval response. | No approval by 12:00 PM Eastern Time on November 5.
+
+DECISIONS NEEDED
+Decision | Decision owner | Recommendation | Needed by | Effect of delay
+Release the standard confirmation email on November 6, or hold for the branded version. | Morgan Lee, Product Sponsor | Release the standard email and schedule the branded version as follow-up work. | November 5, 2026, 12:00 PM Eastern Time | The team cannot finalize the release scope or complete release preparation.
+
+Verified course plan date: 2026-11-04

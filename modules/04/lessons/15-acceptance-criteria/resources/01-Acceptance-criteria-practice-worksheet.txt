@@ -1,0 +1,25 @@
+Agile Project Management with Jira and Confluence — Lesson 15: Acceptance criteria
+Resource: Acceptance criteria practice worksheet
+Purpose: Help the student draft and check conditions and examples for individual backlog items.
+
+Work-item title: __________
+Story or intended outcome: __________
+
+For each condition, write what must be observable on this work item. State the relevant starting state or input, the action, and the expected result.
+Condition 1: __________
+Condition 2: __________
+Condition 3, if needed: __________
+
+Ordinary example:
+Given [account, input, or starting state]: __________
+When [action]: __________
+Then [observable result]: __________
+
+Failure or boundary example:
+Given [invalid input or boundary state]: __________
+When [action]: __________
+Then [observable result, including what must not happen]: __________
+
+Review each line: Can two reviewers run the same example and agree whether it passed? Does each example match its condition? Does the result say what to observe rather than prescribe an implementation? Are these conditions attached to the work item that promises the behavior?
+
+Verified course plan date: 2026-11-04

@@ -1,0 +1,27 @@
+Agile Project Management with Jira and Confluence — Lesson 29: Defect triage
+Resource: Defect triage practice card and record
+Purpose: Provide a reusable example for separating defect impact, scheduling urgency, and next-action ownership.
+
+PRACTICE CARD
+A booking service sends confirmation emails for in-person classes. After a mobile booking, the confirmation email omits the class location. The booking is saved, and its booking-details page shows the location. An affected class starts tomorrow. For this exercise, the sprint goal is dependable booking confirmations. This is a supplied practice report, not a claim that you reproduced the defect.
+
+JIRA BUG SUMMARY
+Confirmation email omits location after mobile class booking
+
+DESCRIPTION TO ADAPT
+Reported steps: Complete a mobile booking for an in-person class. Open the confirmation email.
+Expected: The email includes the class location.
+Reported actual: The email omits the class location.
+Additional context: The booking is saved and the location appears on the booking-details page. An affected class begins tomorrow.
+Severity (impact): Moderate — customers may miss the location in the email, but the booking is intact and the details page provides a workaround.
+Priority rationale: High — the class starts tomorrow and dependable confirmations support the exercise sprint goal.
+Next action: The assignee checks reproduction, records the affected conditions, and routes the work to the appropriate engineer if a fix is needed.
+
+FIELDS TO CHECK
+Priority: High.
+Assignee: The named person who has accepted responsibility for the next check. In the demonstration, use Assign to me with the actual training account.
+
+QUICK SELF-CHECK
+Is the reported behavior distinct from the expected behavior? Does the severity explanation describe harm rather than scheduling? Does the priority explanation describe why action is timely? Is the assignee a real, available person with a specific next action? If new evidence changes the impact or timing, review the ratings.
+
+Verified course plan date: 2026-11-04
